@@ -1,25 +1,32 @@
+# Global tools, managed by mise (`mise install`, `mise up`).
+# Neovim finds these through mise's shims (see dot_config/nvim/lua/config/mise.lua).
+
 [settings]
+# Let the pipx backend use uv instead of requiring pipx.
 pipx.uvx = true
 
 [tools]
+# Runtimes
 node = "latest"
 pnpm = "latest"
 uv = "latest"
-java = "temurin-25"
+java = "temurin-25" # Required by jdtls
 
 # LSP servers
 "github:clangd/clangd" = { version = "latest", asset_pattern = "clangd-linux-*.zip" }
-"npm:vscode-langservers-extracted" = "latest"
+"npm:vscode-langservers-extracted" = "latest" # cssls, html, jsonls
 "npm:dockerfile-language-server-nodejs" = "latest"
 "npm:@microsoft/compose-language-service" = "latest"
 "npm:bash-language-server" = "latest"
 "npm:@vtsls/language-server" = "latest"
+# 3.3.x depends on volar-service-pug@0.0.71, which fails mise's npm trust policy (lost provenance).
 "npm:@vue/language-server" = "3.2.4"
 "npm:yaml-language-server" = "latest"
 lua-language-server = "latest"
 ruff = "latest"
 ty = "latest"
 tombi = "latest"
+# jdtls is published only on download.eclipse.org, with a build timestamp in the file name.
 "http:jdtls" = { version = "1.63.0", url = "https://download.eclipse.org/jdtls/milestones/1.63.0/jdt-language-server-1.63.0-202610191322.tar.gz" }
 "http:lombok" = { version = "1.18.48", url = "https://repo1.maven.org/maven2/org/projectlombok/lombok/{{ version }}/lombok-{{ version }}.jar" }
 

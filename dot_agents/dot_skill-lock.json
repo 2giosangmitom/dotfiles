@@ -1,68 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "humanizer": {
-      "source": "blader/humanizer",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/blader/humanizer.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "a32f24407364c74c812b43c15926d638bee1e072",
-      "pluginName": "humanizer",
-      "installedAt": "2026-11-06T02:35:39.902Z",
-      "updatedAt": "2026-11-21T13:04:24.168Z",
-      "commit": "a32f24407364c74c812b43c15926d638bee1e072"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-11-06T02:35:43.390Z",
-      "updatedAt": "2026-11-21T13:04:24.175Z",
-      "commit": "57217cf86ba38148a57af9e90d14a4c049558330"
-    },
-    "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "skillPath": "skills/agent-browser/SKILL.md",
-      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
-      "installedAt": "2026-11-06T04:34:51.898Z",
-      "updatedAt": "2026-11-21T13:04:24.180Z",
-      "commit": "1fde6b90e8f17474b2f122d4b4ce43a7fa0a6aa0"
-    },
-    "caveman": {
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "skillPath": "skills/caveman/SKILL.md",
-      "skillFolderHash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
-      "installedAt": "2026-11-08T06:33:37.655Z",
-      "updatedAt": "2026-11-21T13:04:24.204Z",
-      "commit": "a192894723a8f47e7f504c7b5041967ff1f18e55"
-    },
-    "tuicr": {
-      "source": "agavra/tuicr",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/agavra/tuicr.git",
-      "skillPath": "skills/tuicr/SKILL.md",
-      "skillFolderHash": "050553a1c64cec96c2fcb6db7b2970bc0b074349",
-      "installedAt": "2026-11-13T12:47:28.261Z",
-      "updatedAt": "2026-11-21T13:04:24.231Z",
-      "commit": "139f9ae11b94aab13533a83271f4fc55b486da33"
-    },
-    "i-have-adhd": {
-      "source": "ayghri/i-have-adhd",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
-      "skillPath": "skills/i-have-adhd/SKILL.md",
-      "skillFolderHash": "759f1e56d0d2fdd3819d2a53b81e72767c08d914",
-      "installedAt": "2026-11-14T08:01:14.015Z",
-      "updatedAt": "2026-11-21T13:04:24.247Z",
-      "commit": "1ecea1993b7fce257ffbd686c070948b5e07eda6"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -82,5 +18,69 @@
     "warp",
     "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "agent-browser": {
+      "commit": "1fde6b90e8f17474b2f122d4b4ce43a7fa0a6aa0",
+      "installedAt": "2026-11-06T04:34:51.898Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-11-21T13:04:24.180Z"
+    },
+    "caveman": {
+      "commit": "a192894723a8f47e7f504c7b5041967ff1f18e55",
+      "installedAt": "2026-11-08T06:33:37.655Z",
+      "skillFolderHash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-11-21T13:04:24.204Z"
+    },
+    "find-skills": {
+      "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
+      "installedAt": "2026-11-06T02:35:43.390Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-11-21T13:04:24.175Z"
+    },
+    "humanizer": {
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "installedAt": "2026-11-06T02:35:39.902Z",
+      "pluginName": "humanizer",
+      "skillFolderHash": "a32f24407364c74c812b43c15926d638bee1e072",
+      "skillPath": "SKILL.md",
+      "source": "blader/humanizer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/blader/humanizer.git",
+      "updatedAt": "2026-11-21T13:04:24.168Z"
+    },
+    "i-have-adhd": {
+      "commit": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+      "installedAt": "2026-11-14T08:01:14.015Z",
+      "skillFolderHash": "759f1e56d0d2fdd3819d2a53b81e72767c08d914",
+      "skillPath": "skills/i-have-adhd/SKILL.md",
+      "source": "ayghri/i-have-adhd",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
+      "updatedAt": "2026-11-21T13:04:24.247Z"
+    },
+    "tuicr": {
+      "commit": "127d33c946ffacabfd27e304788d00d4c20d5a33",
+      "installedAt": "2026-11-13T12:47:28.261Z",
+      "skillFolderHash": "db52cd63cc78848184fa5ed2adb19d3be6a34d0e",
+      "skillPath": "skills/tuicr/SKILL.md",
+      "source": "agavra/tuicr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/agavra/tuicr.git",
+      "updatedAt": "2026-12-02T14:12:01.130Z"
+    }
+  },
+  "version": 3
 }
