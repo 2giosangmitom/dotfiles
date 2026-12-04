@@ -71,6 +71,16 @@
       "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
       "updatedAt": "2026-11-21T13:04:24.247Z"
     },
+    "impeccable": {
+      "commit": "3add5520cf13306c1a421e95aec7ceeebebf40c4",
+      "installedAt": "2026-12-02T14:46:39.228Z",
+      "skillFolderHash": "21080d87ae5bf504d4f66a9a35765767bf305874",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pbakaus/impeccable.git",
+      "updatedAt": "2026-12-02T14:46:39.228Z"
+    },
     "tuicr": {
       "commit": "127d33c946ffacabfd27e304788d00d4c20d5a33",
       "installedAt": "2026-11-13T12:47:28.261Z",

@@ -49,3 +49,6 @@ tree-sitter = "latest" # nvim-treesitter builds parsers with it
 "http:vscode-java-debug" = { version = "0.60.0", url = "https://open-vsx.org/api/vscjava/vscode-java-debug/{{ version }}/file/vscjava.vscode-java-debug-{{ version }}.vsix", format = "zip" }
 "http:vscode-java-test" = { version = "0.47.0", url = "https://open-vsx.org/api/vscjava/vscode-java-test/{{ version }}/file/vscjava.vscode-java-test-{{ version }}.vsix", format = "zip" }
 agent-browser = "latest"
+gradle = "latest"
+dotenvx = "latest"
+google-java-format = "latest"

@@ -191,4 +191,7 @@ return {
 			callback = start_jdtls,
 		})
 	end,
+	formatters = {
+		java = { "google-java-format" },
+	},
 }
