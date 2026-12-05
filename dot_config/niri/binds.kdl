@@ -1,6 +1,6 @@
 binds {
   Mod+Shift+Slash { show-hotkey-overlay; }
-  Mod+Return hotkey-overlay-title="Open Terminal" { spawn "alacritty"; }
+  Mod+Return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
   Mod+D hotkey-overlay-title="Toggle Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
 
   Mod+P repeat=false { spawn-sh "wl-mirror $(niri msg --json focused-output | jq -r .name)"; }

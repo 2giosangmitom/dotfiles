@@ -1,7 +1,7 @@
 window-rule {
   match title="Brave"
   match title="Visual Studio Code"
-  match title="Alacritty"
+  match app-id="^kitty$"
   open-maximized true
 }
 
@@ -31,15 +31,6 @@ blur {
 
 // Apps: realistic blur (non-xray). Visible where windows are semitransparent.
 window-rule {
-  background-effect {
-    blur true
-    xray false
-  }
-}
-
-// Explicit blur for Alacritty (required for its transparency to show blur).
-window-rule {
-  match app-id="^Alacritty$"
   background-effect {
     blur true
     xray false

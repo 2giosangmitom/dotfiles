@@ -4,6 +4,7 @@
 # the same keys, so templates can use any of them without knowing the flavor:
 #
 #   bg / fg / fg_dim / fg_bright   main background and text
+#   kitty_bg                      one RGB step from bg so Kitty keeps app backgrounds opaque
 #   crust                          darkest shade; text on colored backgrounds
 #   surface / selection / border   raised panels, selected rows, separators
 #   muted                          de-emphasized text (symlinks, hints)
@@ -24,7 +25,7 @@ state_file = ".config/nightfall/theme"
 # Targets re-applied by mitom-theme-switch. Add a path here when you theme a
 # new app.
 targets = [
-  ".config/alacritty/theme.toml",
+  ".config/kitty/theme.conf",
   ".config/lazygit/config.yml",
   ".config/niri/layout.kdl",
   ".config/noctalia/noctalia-config.toml",
@@ -34,6 +35,7 @@ targets = [
 
 [theme.flavors.nightfall]
 bg        = "#141423"
+kitty_bg  = "#141424"
 fg        = "#e9e9f4"
 fg_dim    = "#c5c5de"
 fg_bright = "#f7f7fb"
@@ -80,6 +82,7 @@ white   = "#9999af"
 
 [theme.flavors.deeper-night]
 bg        = "#0e131b"
+kitty_bg  = "#0e131c"
 fg        = "#f8e9e9"
 fg_dim    = "#c9c9c9"
 fg_bright = "#ffffff"
@@ -126,6 +129,7 @@ white   = "#9a9c9e"
 
 [theme.flavors.maron]
 bg        = "#121518"
+kitty_bg  = "#121519"
 fg        = "#f5f5dc"
 fg_dim    = "#c0c5c1"
 fg_bright = "#ffffff"
@@ -172,6 +176,7 @@ white   = "#959997"
 
 [theme.flavors.winter]
 bg        = "#F7F9FC"
+kitty_bg  = "#F7F9FD"
 fg        = "#273548"
 fg_dim    = "#465568"
 fg_bright = "#111B29"

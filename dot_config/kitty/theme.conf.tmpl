@@ -1,0 +1,22 @@
+{{- $flavor := includeTemplate "theme/flavor" . -}}
+{{- $t := index .theme.flavors $flavor -}}
+# Nightfall {{ $flavor }}, generated from .chezmoidata/theme.toml.
+foreground {{ $t.fg }}
+background {{ $t.kitty_bg }}
+cursor {{ $t.fg }}
+cursor_text_color {{ $t.bg }}
+selection_foreground {{ $t.fg }}
+selection_background {{ $t.selection }}
+
+active_tab_foreground {{ $t.bg }}
+active_tab_background {{ $t.accent }}
+inactive_tab_foreground {{ $t.fg_dim }}
+inactive_tab_background {{ $t.surface }}
+tab_bar_background {{ $t.bg }}
+{{- range $index, $group := list "normal" "bright" }}
+{{- $colors := index $t $group }}
+
+{{- range $i, $name := list "black" "red" "green" "yellow" "blue" "magenta" "cyan" "white" }}
+color{{ add (mul $index 8) $i }} {{ index $colors $name }}
+{{- end }}
+{{- end }}
