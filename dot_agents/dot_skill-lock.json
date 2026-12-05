@@ -61,14 +61,14 @@
       "updatedAt": "2026-12-04T08:10:36.525Z"
     },
     "antislop": {
-      "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
+      "commit": "80ff9f6b59470c45bc1766d00e32c941449c97b8",
       "installedAt": "2026-12-04T08:04:06.156Z",
-      "skillFolderHash": "618856bee5e7e74d4549a53cbf4692cb8ca4410d",
+      "skillFolderHash": "a7d987a982c8ab97fbf17b25bb297bf3211c3940",
       "skillPath": "skills/antislop/SKILL.md",
       "source": "miqdadbadjuber/anti-slop",
       "sourceType": "github",
       "sourceUrl": "https://github.com/miqdadbadjuber/anti-slop.git",
-      "updatedAt": "2026-12-04T08:04:06.156Z"
+      "updatedAt": "2026-12-05T08:31:28.254Z"
     },
     "antislop-code": {
       "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
@@ -91,14 +91,14 @@
       "updatedAt": "2026-12-04T08:04:06.158Z"
     },
     "antislop-human": {
-      "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
+      "commit": "80ff9f6b59470c45bc1766d00e32c941449c97b8",
       "installedAt": "2026-12-04T08:04:06.158Z",
-      "skillFolderHash": "172f7f3912b0d0855a32841890988da0bfeb2fa6",
+      "skillFolderHash": "a6730fdefca13ba1f8ca8bae8b6cc52c23a27a49",
       "skillPath": "skills/antislop-human/SKILL.md",
       "source": "miqdadbadjuber/anti-slop",
       "sourceType": "github",
       "sourceUrl": "https://github.com/miqdadbadjuber/anti-slop.git",
-      "updatedAt": "2026-12-04T08:04:06.158Z"
+      "updatedAt": "2026-12-05T08:31:28.288Z"
     },
     "antislop-layoutmobile": {
       "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
@@ -111,24 +111,24 @@
       "updatedAt": "2026-12-04T08:04:06.159Z"
     },
     "antislop-pixel": {
-      "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
+      "commit": "80ff9f6b59470c45bc1766d00e32c941449c97b8",
       "installedAt": "2026-12-04T08:04:06.159Z",
-      "skillFolderHash": "14e62ed3c261e451105dec09ec2dffb609f0dfe8",
+      "skillFolderHash": "011c75dc53c83c1129a6959f29b318468740ddcb",
       "skillPath": "skills/antislop-pixel/SKILL.md",
       "source": "miqdadbadjuber/anti-slop",
       "sourceType": "github",
       "sourceUrl": "https://github.com/miqdadbadjuber/anti-slop.git",
-      "updatedAt": "2026-12-04T08:04:06.159Z"
+      "updatedAt": "2026-12-05T08:31:30.394Z"
     },
     "antislop-ui": {
-      "commit": "6437589dbe16b664f2f4e09ec93d66ab3452b3b5",
+      "commit": "80ff9f6b59470c45bc1766d00e32c941449c97b8",
       "installedAt": "2026-12-04T08:04:06.160Z",
-      "skillFolderHash": "0c979fd4544c96444a8d70960dab7beecb0f63d9",
+      "skillFolderHash": "0a8d38315fb5dd0ea5febb40d70a860b6af80c7b",
       "skillPath": "skills/antislop-ui/SKILL.md",
       "source": "miqdadbadjuber/anti-slop",
       "sourceType": "github",
       "sourceUrl": "https://github.com/miqdadbadjuber/anti-slop.git",
-      "updatedAt": "2026-12-04T08:04:06.160Z"
+      "updatedAt": "2026-12-05T08:31:30.418Z"
     },
     "break-ui": {
       "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -222,14 +222,14 @@
       "updatedAt": "2026-11-21T13:04:24.247Z"
     },
     "impeccable": {
-      "commit": "3add5520cf13306c1a421e95aec7ceeebebf40c4",
+      "commit": "fd00b34ef636a3b69b82e500b18370664dc9274e",
       "installedAt": "2026-12-02T14:46:39.228Z",
-      "skillFolderHash": "21080d87ae5bf504d4f66a9a35765767bf305874",
+      "skillFolderHash": "19e0d5c8a00c4e57398a3f731660ebe0435cb385",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-02T14:46:39.228Z"
+      "updatedAt": "2026-12-05T08:31:32.073Z"
     },
     "improve-animations": {
       "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
