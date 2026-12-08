@@ -1,49 +1,49 @@
 return {
-	{
-		"stevearc/conform.nvim",
-		opts = {
-			formatters_by_ft = {
-				lua = { "stylua" },
-			},
-		},
-	},
+  {
+    'stevearc/conform.nvim',
+    opts = {
+      formatters_by_ft = {
+        lua = { 'stylua' },
+      },
+    },
+  },
 
-	{
-		"nvim-treesitter/nvim-treesitter",
-		opts = {
-			ensure_installed = { "lua" },
-		},
-	},
+  {
+    'nvim-treesitter/nvim-treesitter',
+    opts = {
+      ensure_installed = { 'lua' },
+    },
+  },
 
-	{
-		"folke/lazydev.nvim",
-		ft = "lua",
-		opts = {
-			library = {
-				{ path = "${3rd}/luv/library", words = { "vim%.uv" } },
-			},
-		},
-	},
+  {
+    'folke/lazydev.nvim',
+    ft = 'lua',
+    opts = {
+      library = {
+        { path = '${3rd}/luv/library', words = { 'vim%.uv' } },
+      },
+    },
+  },
 
-	{
-		"saghen/blink.cmp",
-		opts = {
-			sources = {
-				default = { "lazydev" },
-				providers = {
-					lazydev = {
-						name = "LazyDev",
-						module = "lazydev.integrations.blink",
-					},
-				},
-			},
-		},
-	},
+  {
+    'saghen/blink.cmp',
+    opts = {
+      sources = {
+        default = { 'lazydev' },
+        providers = {
+          lazydev = {
+            name = 'LazyDev',
+            module = 'lazydev.integrations.blink',
+          },
+        },
+      },
+    },
+  },
 
-	{
-		"AstroNvim/astrolsp",
-		opts = {
-			servers = { "lua_ls" },
-		},
-	},
+  {
+    'AstroNvim/astrolsp',
+    opts = {
+      servers = { 'lua_ls' },
+    },
+  },
 }

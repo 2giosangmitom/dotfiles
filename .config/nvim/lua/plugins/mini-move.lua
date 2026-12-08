@@ -1,5 +1,5 @@
 return {
-	"nvim-mini/mini.move",
-	lazy = false,
-	opts = {},
+  'nvim-mini/mini.move',
+  lazy = false,
+  opts = {},
 }

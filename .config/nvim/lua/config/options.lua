@@ -8,16 +8,15 @@ local opt = vim.opt
 opt.relativenumber = true
 opt.scrolloff = 8
 opt.sidescrolloff = 8
-opt.winborder = "rounded"
-opt.list = true
+opt.winborder = 'rounded'
 opt.laststatus = 3
 opt.conceallevel = 2
 
 -- Editor
 opt.confirm = true
 opt.smoothscroll = true
-opt.jumpoptions = "view"
-opt.inccommand = "nosplit"
+opt.jumpoptions = 'view'
+opt.inccommand = 'nosplit'
 
 -- Indent
 opt.shiftwidth = 2
@@ -27,6 +26,6 @@ opt.expandtab = true
 opt.shiftround = true
 opt.smartindent = true
 
-require("vim._core.ui2").enable({
-	msg = { targets = "msg" },
+require('vim._core.ui2').enable({
+  msg = { targets = 'msg' },
 })

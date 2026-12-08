@@ -1,5 +1,5 @@
 return {
-	"nvim-mini/mini.statusline",
-	event = "VeryLazy",
-	opts = {},
+  'nvim-mini/mini.statusline',
+  event = 'VeryLazy',
+  opts = {},
 }

@@ -1,8 +1,8 @@
 return {
-	diagnostics = {
-		Error = "󰅙 ",
-		Warn = " ",
-		Hint = "󰌵 ",
-		Info = " ",
-	},
+  diagnostics = {
+    Error = '󰅙 ',
+    Warn = ' ',
+    Hint = '󰌵 ',
+    Info = ' ',
+  },
 }

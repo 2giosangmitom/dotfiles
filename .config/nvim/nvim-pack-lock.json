@@ -25,6 +25,10 @@
       "rev": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
+    "gitsigns.nvim": {
+      "rev": "43522561d6c6db677c3fc45c875c9680247eee61",
+      "src": "https://github.com/lewis6991/gitsigns.nvim"
+    },
     "indent-blankline.nvim": {
       "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
@@ -33,17 +37,9 @@
       "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
       "src": "https://github.com/folke/lazydev.nvim"
     },
-    "mini-git": {
-      "rev": "0df7d49a99246b362d47dceafcab7b8fdc116625",
-      "src": "https://github.com/nvim-mini/mini-git"
-    },
     "mini.basics": {
       "rev": "6e7618aeeb18433d7fceb9b12142071c3324b69b",
       "src": "https://github.com/nvim-mini/mini.basics"
-    },
-    "mini.diff": {
-      "rev": "92385df93f81a0934e50c03615865041bc074b28",
-      "src": "https://github.com/nvim-mini/mini.diff"
     },
     "mini.move": {
       "rev": "640f7e3524e4d749d4dcaf1b462d974c3d38bd73",
@@ -76,6 +72,11 @@
     "nvim-web-devicons": {
       "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
+    },
+    "rustaceanvim": {
+      "rev": "b7ca983c6ec88c94cf25e5deaad96df9a68b9a98",
+      "src": "https://github.com/mrcjkb/rustaceanvim",
+      "version": "9.0.0 - 10.0.0"
     },
     "smart-splits.nvim": {
       "rev": "12e3fed9727567309770ff81083a380ad73912ec",

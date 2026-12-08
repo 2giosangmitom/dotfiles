@@ -1,6 +1,6 @@
 return {
-	"lukas-reineke/indent-blankline.nvim",
-	event = "BufEnter",
-	main = "ibl",
-	opts = {},
+  'lukas-reineke/indent-blankline.nvim',
+  lazy = false,
+  main = 'ibl',
+  opts = {},
 }
