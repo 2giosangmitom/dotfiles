@@ -1,0 +1,20 @@
+layout {
+  gaps 16
+  center-focused-column "never"
+
+  default-column-width { proportion 0.5; }
+
+  focus-ring {
+    width 2
+    active-color "#9a86fd"
+    inactive-color "#3b3b66"
+  }
+
+  border {
+    off
+  }
+
+  shadow {
+    off
+  }
+}
