@@ -1,5 +1,3 @@
-local icons = require("config.icons")
-
 -- Disable netrw plugin
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
@@ -31,15 +29,4 @@ opt.smartindent = true
 
 require("vim._core.ui2").enable({
 	msg = { targets = "msg" },
-})
-
-vim.diagnostic.config({
-	signs = {
-		text = {
-			[vim.diagnostic.severity.ERROR] = icons.diagnostics.Error,
-			[vim.diagnostic.severity.WARN] = icons.diagnostics.Warn,
-			[vim.diagnostic.severity.INFO] = icons.diagnostics.Info,
-			[vim.diagnostic.severity.HINT] = icons.diagnostics.Hint,
-		},
-	},
 })
