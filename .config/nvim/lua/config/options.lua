@@ -11,6 +11,7 @@ opt.sidescrolloff = 8
 opt.winborder = 'rounded'
 opt.laststatus = 3
 opt.conceallevel = 2
+opt.winblend = 0
 
 -- Editor
 opt.confirm = true
