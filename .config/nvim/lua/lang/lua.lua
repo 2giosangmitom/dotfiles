@@ -9,9 +9,11 @@ return {
   },
 
   {
-    'nvim-treesitter/nvim-treesitter',
+    'AstroNvim/astrocore',
     opts = {
-      ensure_installed = { 'lua' },
+      treesitter = {
+        ensure_installed = { 'lua' },
+      },
     },
   },
 
@@ -41,9 +43,9 @@ return {
   },
 
   {
-    'AstroNvim/astrolsp',
+    'mason-org/mason-lspconfig.nvim',
     opts = {
-      servers = { 'lua_ls' },
+      ensure_installed = { 'lua_ls' },
     },
   },
 }

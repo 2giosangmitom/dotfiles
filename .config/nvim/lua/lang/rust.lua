@@ -1,8 +1,20 @@
 return {
   {
-    'nvim-treesitter/nvim-treesitter',
+    'AstroNvim/astrocore',
     opts = {
-      ensure_installed = { 'lua' },
+      treesitter = {
+        ensure_installed = { 'rust' },
+      },
+    },
+  },
+
+  {
+    'mason-org/mason-lspconfig.nvim',
+    opts = {
+      ensure_installed = { 'rust_analyzer' },
+      automatic_enable = {
+        exclude = { 'rust_analyzer' },
+      },
     },
   },
 
@@ -13,7 +25,7 @@ return {
       config = {
         ['rust-analyzer'] = {
           on_attach = function(_, bufnr)
-            vim.keymap.set('n', '<leader>a', function()
+            vim.keymap.set('n', '<leader>ca', function()
               vim.cmd.RustLsp('codeAction')
             end, { silent = true, buffer = bufnr })
             vim.keymap.set('n', 'K', function()

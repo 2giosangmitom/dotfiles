@@ -18,7 +18,9 @@ require('zpack').setup({
   },
 })
 
-require('config.options')
+require('vim._core.ui2').enable({
+  msg = { targets = 'msg' },
+})
 require('config.keymaps')
 
-vim.cmd.colorscheme('catppuccin')
+vim.opt.rtp:append('~/Projects/sqmeow.nvim')

@@ -1,8 +1,16 @@
 {
   "plugins": {
+    "astrocore": {
+      "rev": "dcf841415248e78cc4682fcdfe804ef9162fc872",
+      "src": "https://github.com/AstroNvim/astrocore"
+    },
     "astrolsp": {
       "rev": "3076ba9bbdde354bfcd085e55c0b41d4ac75b0a4",
       "src": "https://github.com/AstroNvim/astrolsp"
+    },
+    "astroui": {
+      "rev": "f3a7dd6b01d8394a5c0a5f285ba22911ec227b8f",
+      "src": "https://github.com/AstroNvim/astroui"
     },
     "blink.cmp": {
       "rev": "78336bc89ee5365633bcf754d93df01678b5c08f",
@@ -14,7 +22,7 @@
       "src": "https://github.com/catppuccin/nvim"
     },
     "conform.nvim": {
-      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "fidget.nvim": {
@@ -30,7 +38,7 @@
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "43522561d6c6db677c3fc45c875c9680247eee61",
+      "rev": "c932f605baf74156ecfd2f6de4e498cdb815e310",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "indent-blankline.nvim": {
@@ -40,6 +48,14 @@
     "lazydev.nvim": {
       "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
       "src": "https://github.com/folke/lazydev.nvim"
+    },
+    "mason-lspconfig.nvim": {
+      "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",
+      "src": "https://github.com/mason-org/mason-lspconfig.nvim"
+    },
+    "mason.nvim": {
+      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+      "src": "https://github.com/williamboman/mason.nvim"
     },
     "mini.basics": {
       "rev": "6e7618aeeb18433d7fceb9b12142071c3324b69b",
@@ -57,6 +73,14 @@
       "rev": "5b71f198cf3a2039d1786362274316841379b665",
       "src": "https://github.com/nvim-mini/mini.statusline"
     },
+    "nui.nvim": {
+      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+      "src": "https://github.com/MunifTanjim/nui.nvim"
+    },
+    "nvim-java": {
+      "rev": "db5536b4cb3da153084e50016596fd0e3a319aae",
+      "src": "https://github.com/nvim-java/nvim-java"
+    },
     "nvim-lint": {
       "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
       "src": "https://github.com/mfussenegger/nvim-lint"
@@ -70,7 +94,7 @@
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
-      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
@@ -85,6 +109,10 @@
     "smart-splits.nvim": {
       "rev": "12e3fed9727567309770ff81083a380ad73912ec",
       "src": "https://github.com/smart-splits-nvim/smart-splits.nvim"
+    },
+    "spring-boot.nvim": {
+      "rev": "9880be48170a21d97444b1eba75853fd3bad33c3",
+      "src": "https://github.com/JavaHello/spring-boot.nvim"
     },
     "zpack.nvim": {
       "rev": "27b93dd6dd1a34d803aae5b3f3313546064e6bb0",

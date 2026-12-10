@@ -16,4 +16,9 @@ return {
     { '<leader>ff', '<cmd>FzfLua files<cr>', desc = 'Find files' },
     { '<leader>fb', '<cmd>FzfLua buffers<cr>', desc = 'Find buffers' },
   },
+  config = function(_, opts)
+    local fzf = require('fzf-lua')
+    fzf.setup(opts)
+    fzf.register_ui_select()
+  end,
 }
