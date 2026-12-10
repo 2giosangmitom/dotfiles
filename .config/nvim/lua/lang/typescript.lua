@@ -19,9 +19,9 @@ return {
   },
 
   {
-    'mason-org/mason-lspconfig.nvim',
+    'AstroNvim/astrolsp',
     opts = {
-      ensure_installed = { 'vtsls' },
+      servers = { 'vtsls' },
     },
   },
 }

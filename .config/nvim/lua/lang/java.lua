@@ -9,13 +9,6 @@ return {
   },
 
   {
-    'mason-org/mason-lspconfig.nvim',
-    opts = {
-      ensure_installed = { 'jdtls' },
-    },
-  },
-
-  {
     'stevearc/conform.nvim',
     opts = {
       formatters_by_ft = {
@@ -28,6 +21,7 @@ return {
     'nvim-java/nvim-java',
     ft = 'java',
     dependencies = {
+      'AstroNvim/astrolsp',
       'MunifTanjim/nui.nvim',
       'JavaHello/spring-boot.nvim',
     },
@@ -61,6 +55,7 @@ return {
     },
     config = function(_, opts)
       require('java').setup(opts)
+      vim.lsp.enable('jdtls')
     end,
   },
 }

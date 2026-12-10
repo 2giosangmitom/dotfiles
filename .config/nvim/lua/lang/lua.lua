@@ -43,9 +43,9 @@ return {
   },
 
   {
-    'mason-org/mason-lspconfig.nvim',
+    'AstroNvim/astrolsp',
     opts = {
-      ensure_installed = { 'lua_ls' },
+      servers = { 'lua_ls' },
     },
   },
 }

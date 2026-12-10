@@ -18,9 +18,9 @@ return {
   },
 
   {
-    'mason-org/mason-lspconfig.nvim',
+    'AstroNvim/astrolsp',
     opts = {
-      ensure_installed = { 'tombi' },
+      servers = { 'tombi' },
     },
   },
 }

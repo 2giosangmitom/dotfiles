@@ -49,14 +49,6 @@
       "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
       "src": "https://github.com/folke/lazydev.nvim"
     },
-    "mason-lspconfig.nvim": {
-      "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",
-      "src": "https://github.com/mason-org/mason-lspconfig.nvim"
-    },
-    "mason.nvim": {
-      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
-      "src": "https://github.com/mason-org/mason.nvim"
-    },
     "mini.basics": {
       "rev": "6e7618aeeb18433d7fceb9b12142071c3324b69b",
       "src": "https://github.com/nvim-mini/mini.basics"

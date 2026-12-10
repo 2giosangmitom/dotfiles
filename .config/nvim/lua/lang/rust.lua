@@ -9,16 +9,6 @@ return {
   },
 
   {
-    'mason-org/mason-lspconfig.nvim',
-    opts = {
-      ensure_installed = { 'rust_analyzer' },
-      automatic_enable = {
-        exclude = { 'rust_analyzer' },
-      },
-    },
-  },
-
-  {
     'AstroNvim/astrolsp',
     opts = {
       ---@type table<string,vim.lsp.Config>
