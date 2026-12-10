@@ -13,7 +13,7 @@ return {
         enabled = true,
         highlight = true,
         indent = true,
-        auto_install = true,
+        auto_install = false,
         auto_install_cli = false,
         ensure_installed = { 'vim', 'vimdoc' },
       },

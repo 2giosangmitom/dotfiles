@@ -15,6 +15,7 @@ require('zpack').setup({
   },
   defaults = {
     lazy = true,
+    version = false,
   },
 })
 
