@@ -19,26 +19,22 @@ return {
 
   {
     'AstroNvim/astrolsp',
-    opts = function()
-      ---@module "astrolsp"
-      ---@type AstroLSPOpts
-      local ret = {
-        config = {
-          yamlls = {
-            settings = {
-              yaml = {
-                schemaStore = {
-                  enable = false,
-                },
-                schemas = require('schemastore').yaml.schemas(),
-              },
+    ---@module "astrolsp"
+    ---@param opts AstroLSPOpts
+    opts = function(_, opts)
+      opts = opts or {}
+      opts.config.yamlls = {
+        settings = {
+          yaml = {
+            schemaStore = {
+              enable = false,
             },
+            schemas = require('schemastore').yaml.schemas(),
           },
         },
-        servers = { 'yamlls' },
       }
-
-      return ret
+      vim.list_extend(opts.servers, { 'yamlls' })
+      return opts
     end,
   },
 }

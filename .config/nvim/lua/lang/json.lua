@@ -11,23 +11,20 @@ return {
   {
     'AstroNvim/astrolsp',
     dependencies = 'b0o/schemastore.nvim',
-    opts = function()
-      ---@module "astrolsp"
-      ---@type AstroLSPOpts
-      local ret = {
-        config = {
-          jsonls = {
-            settings = {
-              json = {
-                schemas = require('schemastore').json.schemas(),
-                validate = { enable = true },
-              },
-            },
+    ---@module "astrolsp"
+    ---@param opts AstroLSPOpts
+    opts = function(_, opts)
+      opts = opts or {}
+      opts.config.jsonls = {
+        settings = {
+          json = {
+            schemas = require('schemastore').json.schemas(),
+            validate = { enable = true },
           },
         },
-        servers = { 'jsonls' },
       }
-      return ret
+      vim.list_extend(opts.servers, { 'jsonls' })
+      return opts
     end,
   },
 
