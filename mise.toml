@@ -1,3 +1,6 @@
 [dotfiles]
 "~/.config/nvim" = {}
 "~/.config/niri" = {}
+"~/.agents/.skill-lock.json" = {}
+"~/.agents/skills/2giosangmitom-commit" = {}
+"~/.agents/skills/2giosangmitom-create-pr" = {}
