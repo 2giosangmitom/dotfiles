@@ -73,6 +73,10 @@
       "rev": "77f376bdebb3440ad13bc40b48062b29bccb7577",
       "src": "https://github.com/nvim-mini/mini.surround"
     },
+    "mini.tabline": {
+      "rev": "74c7b6cd22bef48686ec22ea36891ab66ab84d32",
+      "src": "https://github.com/nvim-mini/mini.tabline"
+    },
     "nui.nvim": {
       "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
       "src": "https://github.com/MunifTanjim/nui.nvim"
@@ -126,6 +130,18 @@
     "spring-boot.nvim": {
       "rev": "9880be48170a21d97444b1eba75853fd3bad33c3",
       "src": "https://github.com/JavaHello/spring-boot.nvim"
+    },
+    "todo-comments.nvim": {
+      "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
+      "src": "https://github.com/folke/todo-comments.nvim"
+    },
+    "trouble.nvim": {
+      "rev": "2013559c707ee997a205b29fb21cdde058bb9ad7",
+      "src": "https://github.com/folke/trouble.nvim"
+    },
+    "which-key.nvim": {
+      "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
+      "src": "https://github.com/folke/which-key.nvim"
     },
     "zpack.nvim": {
       "rev": "27b93dd6dd1a34d803aae5b3f3313546064e6bb0",

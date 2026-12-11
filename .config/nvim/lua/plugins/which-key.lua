@@ -1,0 +1,51 @@
+return {
+  'folke/which-key.nvim',
+  event = 'VimEnter',
+  ---@module "which-key"
+  ---@type wk.Config
+  opts = {
+    triggers = {
+      { '<leader>', mode = { 'n', 'x' } },
+      { '[', mode = 'n' },
+      { ']', mode = 'n' },
+      { '<C-x>', mode = 'i' },
+      { 'g', mode = { 'n', 'x' } },
+      { "'", mode = { 'n', 'x' } },
+      { '`', mode = { 'n', 'x' } },
+      { '"', mode = { 'n', 'x' } },
+      { '<C-r>', mode = { 'i', 'c' } },
+      { 'z', mode = { 'n', 'x' } },
+      { '<C-w>', mode = 'n' },
+    },
+    spec = {
+      { '<leader>c', group = 'Code' },
+      { '<leader>d', group = 'Debug', mode = { 'n', 'x' } },
+      { '<leader>f', group = 'Find' },
+      { '<leader>x', group = 'Trouble' },
+      { '<leader><leader>', group = 'Swap windows' },
+      {
+        mode = 'i',
+        { '<C-x><C-d>', desc = 'Defined identifiers' },
+        { '<C-x><C-e>', desc = 'Scroll up' },
+        { '<C-x><C-f>', desc = 'File names' },
+        { '<C-x><C-i>', desc = 'Identifiers' },
+        { '<C-x><C-k>', desc = 'Dictionary' },
+        { '<C-x><C-l>', desc = 'Whole lines' },
+        { '<C-x><C-n>', desc = 'Next completion' },
+        { '<C-x><C-o>', desc = 'Omni completion' },
+        { '<C-x><C-p>', desc = 'Previous completion' },
+        { '<C-x><C-s>', desc = 'Spelling suggestions' },
+        { '<C-x><C-t>', desc = 'Thesaurus' },
+        { '<C-x><C-y>', desc = 'Scroll down' },
+        { '<C-x><C-u>', desc = 'User completion' },
+        { '<C-x><C-v>', desc = 'Command-line completion' },
+        { '<C-x><C-z>', desc = 'Stop completion' },
+        { '<C-x><C-]>', desc = 'Tags' },
+        { '<C-x>s', desc = 'Spelling suggestions' },
+      },
+    },
+    plugins = {
+      spelling = { enabled = false },
+    },
+  },
+}

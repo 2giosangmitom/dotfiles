@@ -4,7 +4,11 @@ return {
   keys = {
     { '<leader>e', '<cmd>NvimTreeToggle<cr>', desc = 'Toggle Tree' },
   },
-  opts = {},
+  ---@type nvim_tree.config
+  opts = {
+    hijack_cursor = true,
+    disable_netrw = true,
+  },
   config = function(_, opts)
     require('nvim-tree').setup(opts)
 

@@ -3,21 +3,6 @@ return {
   dependencies = { 'nvim-treesitter/nvim-treesitter', 'AstroNvim/astroui' },
   lazy = false,
   priority = 10000,
-  keys = {
-    {
-      'H',
-      function()
-        require('astrocore.buffer').nav(-1)
-      end,
-      desc = 'Prev buffer',
-    },
-    {
-      'L',
-      function()
-        require('astrocore.buffer').nav(1)
-      end,
-    },
-  },
   opts = function()
     local astroui = require('astroui')
 
