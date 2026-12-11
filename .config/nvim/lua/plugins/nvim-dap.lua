@@ -148,7 +148,7 @@ return {
 
   {
     'igorlfs/nvim-dap-view',
-    version = vim.version.range('1.*'),
+    version = '1.*',
     ---@module "dap-view"
     ---@type dapview.Config
     opts = {

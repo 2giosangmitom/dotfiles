@@ -68,14 +68,4 @@ return {
     return ret
   end,
   opts_extend = { 'treesitter.ensure_installed' },
-  config = function(_, opts)
-    require('astrocore').setup(opts)
-
-    -- AstroCore's on_load hook requires lazy.nvim.
-    vim.schedule(function()
-      local treesitter = require('astrocore.treesitter')
-      treesitter.installed(true)
-      treesitter.install(opts.treesitter.ensure_installed)
-    end)
-  end,
 }

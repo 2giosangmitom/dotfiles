@@ -48,7 +48,8 @@ return {
         auto_install = false,
       },
       lombok = {
-        enable = false,
+        enable = true,
+        auto_install = true,
       },
       java_test = {
         enable = true,
