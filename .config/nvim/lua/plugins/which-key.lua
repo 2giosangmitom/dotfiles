@@ -18,9 +18,14 @@ return {
       { '<C-w>', mode = 'n' },
     },
     spec = {
+      { '<leader>b', group = 'Buffer' },
       { '<leader>c', group = 'Code' },
       { '<leader>d', group = 'Debug', mode = { 'n', 'x' } },
       { '<leader>f', group = 'Find' },
+      { '<leader>g', group = 'Git' },
+      { '<leader>n', group = 'Notifications' },
+      { '<leader>t', group = 'Terminal' },
+      { '<leader>u', group = 'Toggle' },
       { '<leader>x', group = 'Trouble' },
       { '<leader><leader>', group = 'Swap windows' },
       {

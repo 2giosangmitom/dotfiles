@@ -3,7 +3,7 @@ return {
   ---@module "astroui"
   ---@type AstroUIOpts
   opts = {
-    colorscheme = 'catppuccin',
+    colorscheme = 'nightfall',
     status = {
       modes = {
         n = { 'NORMAL', 'StatuslineModeNormal' },

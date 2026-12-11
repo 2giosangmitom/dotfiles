@@ -1,4 +1,4 @@
-local map = vim.keymap.set
+local map = Snacks.keymap.set
 
 -- Better indenting
 map('x', '<', '<gv', { desc = 'Indent left' })

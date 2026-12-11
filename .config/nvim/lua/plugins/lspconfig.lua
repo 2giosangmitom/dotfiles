@@ -5,7 +5,20 @@ return {
   dependencies = { 'neovim/nvim-lspconfig' },
   opts = {
     servers = {},
-    config = { ['*'] = { capabilities = vim.lsp.protocol.make_client_capabilities() } },
+    file_operations = false,
+    config = {
+      ['*'] = {
+        capabilities = vim.tbl_deep_extend('force', vim.lsp.protocol.make_client_capabilities(), {
+          workspace = {
+            fileOperations = {
+              dynamicRegistration = true,
+              willRename = true,
+              didRename = true,
+            },
+          },
+        }),
+      },
+    },
     features = {
       codelens = false,
       inlay_hints = false,
