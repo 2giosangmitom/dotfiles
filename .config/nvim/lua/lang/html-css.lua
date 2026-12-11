@@ -22,7 +22,7 @@ return {
   {
     'AstroNvim/astrolsp',
     opts = {
-      servers = { 'html', 'cssls' },
+      servers = { 'html', 'cssls', 'tailwindcss' },
     },
   },
 }

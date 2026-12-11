@@ -20,10 +20,24 @@ return {
   },
 
   {
+    'AstroNvim/astrolsp',
+    ---@module "astrolsp"
+    ---@type AstroLSPOpts
+    opts = {
+      config = {
+        jdtls = {
+          cmd_env = {
+            JAVA_TOOL_OPTIONS = '-Djava.import.generatesMetadataFilesAtProjectRoot=false',
+          },
+        },
+      },
+    },
+  },
+
+  {
     'nvim-java/nvim-java',
     ft = 'java',
     dependencies = {
-      'AstroNvim/astrolsp',
       'MunifTanjim/nui.nvim',
       'JavaHello/spring-boot.nvim',
       'mfussenegger/nvim-dap',
