@@ -29,6 +29,7 @@ return {
 
   {
     'mrcjkb/rustaceanvim',
+    dependencies = 'mfussenegger/nvim-dap',
     version = vim.version.range('^9'),
     lazy = false,
   },

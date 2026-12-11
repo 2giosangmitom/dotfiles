@@ -69,6 +69,15 @@
       "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
       "src": "https://github.com/MunifTanjim/nui.nvim"
     },
+    "nvim-dap": {
+      "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+      "src": "https://github.com/mfussenegger/nvim-dap"
+    },
+    "nvim-dap-view": {
+      "rev": "9006e21a7a7fe6e9d9f2543e714f49a829a729d1",
+      "src": "https://github.com/igorlfs/nvim-dap-view",
+      "version": "1.0.0 - 2.0.0"
+    },
     "nvim-java": {
       "rev": "db5536b4cb3da153084e50016596fd0e3a319aae",
       "src": "https://github.com/nvim-java/nvim-java"
@@ -97,6 +106,10 @@
       "rev": "b7ca983c6ec88c94cf25e5deaad96df9a68b9a98",
       "src": "https://github.com/mrcjkb/rustaceanvim",
       "version": "9.0.0 - 10.0.0"
+    },
+    "schemastore.nvim": {
+      "rev": "966d58c6cf5007a5ba3f668956a8a14c98aac34a",
+      "src": "https://github.com/b0o/schemastore.nvim"
     },
     "smart-splits.nvim": {
       "rev": "12e3fed9727567309770ff81083a380ad73912ec",

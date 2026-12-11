@@ -5,11 +5,16 @@ return {
   opts = {
     colorscheme = 'catppuccin',
     icons = {
-      Diagnostic = '󰒡',
       DiagnosticError = '',
       DiagnosticHint = '󰌵',
       DiagnosticInfo = '󰋼',
       DiagnosticWarn = '',
+
+      DapBreakpoint = '',
+      DapBreakpointCondition = '',
+      DapBreakpointRejected = '',
+      DapLogPoint = '󰛿',
+      DapStopped = '󰁕',
     },
   },
 }

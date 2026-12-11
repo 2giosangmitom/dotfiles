@@ -1,3 +1,5 @@
+local mise = require('config.mise')
+
 return {
   {
     'AstroNvim/astrocore',
@@ -24,10 +26,11 @@ return {
       'AstroNvim/astrolsp',
       'MunifTanjim/nui.nvim',
       'JavaHello/spring-boot.nvim',
+      'mfussenegger/nvim-dap',
     },
     opts = {
       jdtls = {
-        path = nil,
+        path = mise.where('vfox:tinnet/vfox-jdtls'),
         auto_install = false,
       },
       lombok = {
@@ -35,18 +38,18 @@ return {
       },
       java_test = {
         enable = true,
-        path = nil,
+        path = vim.fs.joinpath(mise.where('http:vscode-java-test'), 'extension'),
         auto_install = false,
       },
       java_debug_adapter = {
         enable = true,
-        path = nil,
+        path = vim.fs.joinpath(mise.where('http:vscode-java-debug'), 'extension'),
         auto_install = false,
       },
       spring_boot_tools = {
         enable = true,
-        version = 'latest',
-        auto_install = true,
+        path = vim.fs.joinpath(mise.where('http:vscode-spring-boot'), 'extension'),
+        auto_install = false,
       },
       jdk = {
         auto_install = false,
@@ -55,6 +58,11 @@ return {
     },
     config = function(_, opts)
       require('java').setup(opts)
+      local ls_path = vim.fs.joinpath(opts.spring_boot_tools.path, 'language-server')
+      local jars = vim.fn.globpath(ls_path, '*language-server*.jar', false, true)
+      require('spring_boot').setup({
+        ls_path = jars[1],
+      })
       vim.lsp.enable('jdtls')
     end,
   },
