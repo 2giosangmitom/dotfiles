@@ -23,11 +23,6 @@ return {
         update_in_insert = false,
         underline = true,
         severity_sort = true,
-        float = {
-          source = 'if_many',
-          header = '',
-          prefix = '',
-        },
         jump = {
           on_jump = function(_, bufnr)
             vim.diagnostic.open_float({ bufnr = bufnr, scope = 'cursor', focus = false })

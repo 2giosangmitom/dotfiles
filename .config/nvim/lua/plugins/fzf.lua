@@ -2,7 +2,7 @@ return {
   'ibhagwan/fzf-lua',
   dependencies = { 'nvim-tree/nvim-web-devicons' },
   ---@module "fzf-lua"
-  ---@type fzf-lua.Config|{}
+  ---@type fzf-lua.Config
   opts = {
     { 'default-prompt' },
     fzf_colors = true,
@@ -12,9 +12,11 @@ return {
     },
     files = { cwd_prompt = false },
   },
+  cmd = 'FzfLua',
   keys = {
     { '<leader>ff', '<cmd>FzfLua files<cr>', desc = 'Find files' },
     { '<leader>fb', '<cmd>FzfLua buffers<cr>', desc = 'Find buffers' },
+    { '<leader>ft', '<cmd>FzfLua live_grep<cr>', desc = 'Find text' },
   },
   config = function(_, opts)
     local fzf = require('fzf-lua')

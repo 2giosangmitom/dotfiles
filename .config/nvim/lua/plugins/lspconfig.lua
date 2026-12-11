@@ -4,6 +4,7 @@ return {
   event = { 'BufReadPost', 'BufNewFile' },
   dependencies = { 'neovim/nvim-lspconfig' },
   opts = {
+    servers = {},
     config = { ['*'] = { capabilities = vim.lsp.protocol.make_client_capabilities() } },
     features = {
       codelens = false,
