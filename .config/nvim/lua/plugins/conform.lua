@@ -11,6 +11,8 @@ return {
       desc = 'Format code',
     },
   },
+  ---@module "conform"
+  ---@type conform.setupOpts
   opts = {
     format_on_save = {
       timeout_ms = 500,

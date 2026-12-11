@@ -3,7 +3,7 @@ return {
     'AstroNvim/astrocore',
     opts = {
       treesitter = {
-        ensure_installed = { 'json', 'jsonc' },
+        ensure_installed = { 'json' },
       },
     },
   },

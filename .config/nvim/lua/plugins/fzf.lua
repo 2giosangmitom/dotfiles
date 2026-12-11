@@ -1,6 +1,7 @@
 return {
   'ibhagwan/fzf-lua',
   dependencies = { 'nvim-tree/nvim-web-devicons' },
+  event = 'VimEnter',
   ---@module "fzf-lua"
   ---@type fzf-lua.Config
   opts = {
@@ -12,7 +13,6 @@ return {
     },
     files = { cwd_prompt = false },
   },
-  cmd = 'FzfLua',
   keys = {
     { '<leader>ff', '<cmd>FzfLua files<cr>', desc = 'Find files' },
     { '<leader>fb', '<cmd>FzfLua buffers<cr>', desc = 'Find buffers' },

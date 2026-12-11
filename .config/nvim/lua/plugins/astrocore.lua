@@ -1,8 +1,23 @@
 return {
   'AstroNvim/astrocore',
-  dependencies = { 'AstroNvim/astroui' },
+  dependencies = { 'nvim-treesitter/nvim-treesitter', 'AstroNvim/astroui' },
   lazy = false,
   priority = 10000,
+  keys = {
+    {
+      'H',
+      function()
+        require('astrocore.buffer').nav(-1)
+      end,
+      desc = 'Prev buffer',
+    },
+    {
+      'L',
+      function()
+        require('astrocore.buffer').nav(1)
+      end,
+    },
+  },
   opts = function()
     local astroui = require('astroui')
 
@@ -68,4 +83,14 @@ return {
     return ret
   end,
   opts_extend = { 'treesitter.ensure_installed' },
+  config = function(_, opts)
+    require('astrocore').setup(opts)
+
+    -- AstroCore's on_load hook requires lazy.nvim.
+    vim.schedule(function()
+      local treesitter = require('astrocore.treesitter')
+      treesitter.installed(true)
+      treesitter.install(opts.treesitter.ensure_installed)
+    end)
+  end,
 }
