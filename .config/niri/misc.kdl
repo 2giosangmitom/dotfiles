@@ -4,17 +4,11 @@ hotkey-overlay {
 
 prefer-no-csd
 
-animations {
-}
-
 gestures {
   hot-corners {
     off
   }
 }
-
-spawn-sh-at-startup "noctalia"
-spawn-sh-at-startup "fcitx5 -d"
 
 debug {
   honor-xdg-activation-with-invalid-serial

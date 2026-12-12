@@ -1,5 +1,7 @@
 return {
   'folke/trouble.nvim',
+  dependencies = { 'AstroNvim/astroui' },
+  event = { 'BufReadPost', 'BufNewFile' },
   cmd = { 'Trouble' },
   opts = {
     modes = {
@@ -8,6 +10,29 @@ return {
       },
     },
   },
+  config = function(_, opts)
+    local trouble = require('trouble')
+    trouble.setup(opts)
+
+    local separator = require('astroui').get_icon('FoldClosed', 1)
+    local symbols = trouble.statusline({
+      mode = 'lsp_document_symbols',
+      groups = {},
+      title = false,
+      filter = { range = true },
+      format = separator .. '{kind_icon}{symbol.name:Normal}',
+      hl_group = 'WinBar',
+    })
+
+    _G.TroubleWinbar = function()
+      if vim.g.statusline_winid == vim.api.nvim_get_current_win() and vim.bo.buftype == '' and symbols.has() then
+        return vim.trim(symbols.get():sub(#separator + 1))
+      end
+      return ''
+    end
+
+    vim.o.winbar = '%!v:lua.TroubleWinbar()'
+  end,
   keys = {
     { '<leader>xx', '<cmd>Trouble diagnostics toggle<cr>', desc = 'Diagnostics (Trouble)' },
     { '<leader>xX', '<cmd>Trouble diagnostics toggle filter.buf=0<cr>', desc = 'Buffer Diagnostics (Trouble)' },

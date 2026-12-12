@@ -1,0 +1,116 @@
+[theme]
+mode = "dark"
+source = "custom"
+custom_palette = "nightfall"
+
+[shell]
+settings_window_translucent = true
+
+[shell.screenshot]
+save_to_file = true
+directory = "~/Pictures/Screenshots"
+filename_pattern = "Screenshot from %Y-%m-%d %H-%M-%S"
+copy_to_clipboard = true
+
+[shell.panel]
+transparency_mode = "glass"
+
+[osd.kinds]
+bluetooth = false
+caffeine = false
+dnd = false
+lock_keys = false
+power_profile = false
+wifi = false
+
+[bar.default]
+position = "top"
+layer = "top"
+reserve_space = true
+thickness = 38
+margin_edge = 0
+margin_ends = 100
+padding = 24
+radius = 12
+concave_edge_corners = true
+background_opacity = 1.0
+compositor_blur = true
+border_width = 0.0
+shadow = true
+capsule = false
+widget_spacing = 12
+start = ["clock", "launcher", "workspaces", "active_window"]
+center = []
+end = [
+  "tray",
+  "privacy",
+  "notifications",
+  "network",
+  "volume",
+  "battery",
+  "cpu",
+  "ram",
+  "disk",
+  "gpu",
+  "control-center",
+]
+
+[widget.clock]
+type = "clock"
+format = "{:%a %d %b  %H:%M}"
+
+[widget.active_window]
+max_length = 180.0
+min_length = 80.0
+title_scroll = "none"
+
+[widget.workspaces]
+style = "regular"
+focused_color = "primary"
+occupied_color = "outline_variant"
+empty_color = "surface_container"
+urgent_color = "error"
+
+[widget.cpu]
+type = "sysmon"
+stat = "cpu_usage"
+visualization = "none"
+show_glyph = false
+custom_label = "CPU"
+show_value = true
+label_show_units = true
+label_min_width = 36.0
+
+[widget.ram]
+type = "sysmon"
+stat = "ram_pct"
+visualization = "none"
+show_glyph = false
+custom_label = "RAM"
+show_value = true
+label_show_units = true
+label_min_width = 36.0
+
+[widget.disk]
+type = "sysmon"
+stat = "disk_used_pct"
+path = "/"
+visualization = "none"
+show_glyph = false
+custom_label = "SSD"
+show_value = true
+label_show_units = true
+label_min_width = 36.0
+
+[widget.gpu]
+type = "sysmon"
+stat = "gpu_usage"
+visualization = "none"
+show_glyph = false
+custom_label = "GPU"
+show_value = true
+label_show_units = true
+label_min_width = 36.0
+
+[backdrop]
+enabled = true

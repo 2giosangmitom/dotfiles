@@ -4,10 +4,20 @@ layout {
 
   default-column-width { proportion 0.5; }
 
+  preset-column-widths {
+    proportion 0.33333
+    proportion 0.5
+    proportion 0.66667
+  }
+
+  preset-window-heights {
+    proportion 0.33333
+    proportion 0.5
+    proportion 1.0
+  }
+
   focus-ring {
     width 2
-    active-color "#9a86fd"
-    inactive-color "#3b3b66"
   }
 
   border {

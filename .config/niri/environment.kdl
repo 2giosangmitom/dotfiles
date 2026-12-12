@@ -1,0 +1,7 @@
+environment {
+  QT_QPA_PLATFORM "wayland;xcb"
+  QT_IM_MODULE "fcitx"
+  XMODIFIERS "@im=fcitx"
+  MOZ_ENABLE_WAYLAND "1"
+  NVD_BACKEND "direct"
+}

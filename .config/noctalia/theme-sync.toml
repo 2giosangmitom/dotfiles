@@ -1,0 +1,4 @@
+[hooks]
+started = "flock -w 30 \"$XDG_RUNTIME_DIR/noctalia-theme-sync.lock\" mise -C \"$HOME/.dotfiles\" run theme:render"
+colors_changed = "flock -w 30 \"$XDG_RUNTIME_DIR/noctalia-theme-sync.lock\" mise -C \"$HOME/.dotfiles\" run theme:render"
+theme_mode_changed = "flock -w 30 \"$XDG_RUNTIME_DIR/noctalia-theme-sync.lock\" mise -C \"$HOME/.dotfiles\" run theme:render"

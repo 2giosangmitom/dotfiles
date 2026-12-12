@@ -3,7 +3,7 @@ return {
   ---@module "astroui"
   ---@type AstroUIOpts
   opts = {
-    colorscheme = 'nightfall',
+    colorscheme = require('config.theme').colorscheme,
     status = {
       modes = {
         n = { 'NORMAL', 'StatuslineModeNormal' },
@@ -48,6 +48,10 @@ return {
       GitStaged = '✓',
       GitUnstaged = '✗',
       GitUntracked = '★',
+
+      FoldClosed = '',
+      FoldOpened = '',
+      FoldSeparator = ' ',
     },
   },
 }

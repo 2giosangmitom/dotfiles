@@ -47,6 +47,7 @@ return {
           laststatus = 3,
           conceallevel = 2,
           winblend = 0,
+          pumblend = 0,
           confirm = true,
           smoothscroll = true,
           jumpoptions = 'view',

@@ -1,0 +1,39 @@
+animations {
+  // Uncomment for reduced motion.
+  // off
+
+  // Critically damped springs preserve momentum from touchpad gestures.
+  workspace-switch {
+    spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+  }
+
+  horizontal-view-movement {
+    spring damping-ratio=1.0 stiffness=900 epsilon=0.0001
+  }
+
+  window-movement {
+    spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+  }
+
+  window-resize {
+    spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+  }
+
+  window-open {
+    duration-ms 150
+    curve "cubic-bezier" 0.23 1.0 0.32 1.0
+  }
+
+  window-close {
+    duration-ms 125
+    curve "cubic-bezier" 0.23 1.0 0.32 1.0
+  }
+
+  overview-open-close {
+    spring damping-ratio=1.0 stiffness=900 epsilon=0.0001
+  }
+
+  screenshot-ui-open {
+    off
+  }
+}

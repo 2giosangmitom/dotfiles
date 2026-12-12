@@ -1,16 +1,42 @@
 binds {
+  // Applications and shell
   Mod+Shift+Slash { show-hotkey-overlay; }
-  Mod+Return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
-  Mod+D hotkey-overlay-title="Toggle Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
+  Mod+Return repeat=false hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
+  Mod+D repeat=false hotkey-overlay-title="Toggle Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+  Mod+B repeat=false hotkey-overlay-title="Open Brave" { spawn "brave"; }
+  Mod+E repeat=false hotkey-overlay-title="Open Files" { spawn "nautilus" "--new-window"; }
 
-  Mod+P repeat=false { spawn-sh "wl-mirror $(niri msg --json focused-output | jq -r .name)"; }
+  Mod+Ctrl+V repeat=false hotkey-overlay-title="Clipboard History" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+  Mod+Ctrl+Space repeat=false hotkey-overlay-title="Control Center" { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
+  Mod+Ctrl+N repeat=false hotkey-overlay-title="Notifications" { spawn "noctalia" "msg" "panel-toggle" "control-center" "notifications"; }
+  Mod+Shift+Space repeat=false hotkey-overlay-title="Toggle Top Bar" { spawn "noctalia" "msg" "bar-toggle"; }
+  Mod+Ctrl+W repeat=false hotkey-overlay-title="Wallpaper Picker" { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
+  Mod+Ctrl+Alt+R repeat=false hotkey-overlay-title="Reload Noctalia" { spawn "noctalia" "msg" "config-reload"; }
+  Mod+Shift+Escape repeat=false hotkey-overlay-title="Session Menu" { spawn "noctalia" "msg" "panel-toggle" "session"; }
+  Mod+Ctrl+Escape repeat=false hotkey-overlay-title="Lock Screen" { spawn "noctalia" "msg" "session" "lock"; }
 
-  XF86AudioRaiseVolume { spawn-sh "noctalia msg volume-up"; }
-  XF86AudioLowerVolume { spawn-sh "noctalia msg volume-down"; }
-  XF86AudioMute { spawn-sh "noctalia msg volume-mute"; }
-  XF86MonBrightnessUp { spawn-sh "noctalia msg brightness-up"; }
-  XF86MonBrightnessDown { spawn-sh "noctalia msg brightness-down"; }
+  // Select the source for Niri's dynamic screencast.
+  Mod+P repeat=false { set-dynamic-cast-monitor; }
+  Mod+Shift+P repeat=false { set-dynamic-cast-window; }
+  Mod+Alt+P repeat=false { clear-dynamic-cast-target; }
 
+  // Laptop and media keys
+  XF86AudioRaiseVolume allow-when-locked=true { spawn "noctalia" "msg" "volume-up"; }
+  XF86AudioLowerVolume allow-when-locked=true { spawn "noctalia" "msg" "volume-down"; }
+  XF86AudioMute allow-when-locked=true repeat=false { spawn "noctalia" "msg" "volume-mute"; }
+  XF86MonBrightnessUp allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"; }
+  XF86MonBrightnessDown allow-when-locked=true { spawn "noctalia" "msg" "brightness-down"; }
+
+  XF86AudioMicMute allow-when-locked=true repeat=false { spawn "noctalia" "msg" "mic-mute"; }
+  XF86AudioPlay allow-when-locked=true repeat=false { spawn "noctalia" "msg" "media" "toggle"; }
+  XF86AudioNext allow-when-locked=true repeat=false { spawn "noctalia" "msg" "media" "next"; }
+  XF86AudioPrev allow-when-locked=true repeat=false { spawn "noctalia" "msg" "media" "previous"; }
+  XF86KbdBrightnessUp allow-when-locked=true { spawn "noctalia" "msg" "keyboard-backlight-up"; }
+  XF86KbdBrightnessDown allow-when-locked=true { spawn "noctalia" "msg" "keyboard-backlight-down"; }
+
+  // Focus and navigation
+  Alt+Tab repeat=false { focus-window-previous; }
+  Mod+Tab repeat=false { focus-workspace-previous; }
   Mod+O repeat=false { toggle-overview; }
   Mod+Q repeat=false { close-window; }
 
@@ -43,11 +69,18 @@ binds {
   Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
   Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
 
+  // External display navigation
   Mod+Shift+H { focus-monitor-left; }
   Mod+Shift+J { focus-monitor-down; }
   Mod+Shift+K { focus-monitor-up; }
   Mod+Shift+L { focus-monitor-right; }
 
+  Mod+Ctrl+Shift+H { move-column-to-monitor-left; }
+  Mod+Ctrl+Shift+J { move-column-to-monitor-down; }
+  Mod+Ctrl+Shift+K { move-column-to-monitor-up; }
+  Mod+Ctrl+Shift+L { move-column-to-monitor-right; }
+
+  // Workspaces
   Mod+1 { focus-workspace 1; }
   Mod+2 { focus-workspace 2; }
   Mod+3 { focus-workspace 3; }
@@ -67,6 +100,7 @@ binds {
   Mod+Ctrl+8 { move-column-to-workspace 8; }
   Mod+Ctrl+9 { move-column-to-workspace 9; }
 
+  // Tiling and sizing
   Mod+BracketLeft  { consume-or-expel-window-left; }
   Mod+BracketRight { consume-or-expel-window-right; }
 
@@ -101,10 +135,16 @@ binds {
 
   Mod+W { toggle-column-tabbed-display; }
 
-  Mod+S { spawn-sh "noctalia msg screenshot-region"; }
-  Mod+Ctrl+S { spawn-sh "noctalia msg screenshot-fullscreen"; }
-  Mod+Alt+S { spawn-sh "noctalia msg screenshot-window"; }
+  // Screenshots
+  Print repeat=false { spawn "noctalia" "msg" "screenshot-region"; }
+  Alt+Print repeat=false { spawn "noctalia" "msg" "screenshot-window"; }
+  Ctrl+Print repeat=false { spawn "noctalia" "msg" "screenshot-fullscreen"; }
+  Mod+S repeat=false { spawn "noctalia" "msg" "screenshot-region"; }
+  Mod+Shift+S repeat=false { spawn "noctalia" "msg" "screenshot-annotate"; }
+  Mod+Ctrl+S repeat=false { spawn "noctalia" "msg" "screenshot-fullscreen"; }
+  Mod+Alt+S repeat=false { spawn "noctalia" "msg" "screenshot-window"; }
 
+  // Session
   Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
   Mod+Shift+E { quit; }
 }

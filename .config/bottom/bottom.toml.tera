@@ -1,0 +1,92 @@
+{% set config = read_toml(path=".config/noctalia/noctalia-config.toml") -%}
+{% set state_home = get_env(name="XDG_STATE_HOME", default=env.HOME ~ "/.local/state") -%}
+{% set state_home = state_home if state_home != "" else env.HOME ~ "/.local/state" -%}
+{% set state_path = state_home ~ "/noctalia/settings.toml" -%}
+{% set state = read_toml(path=state_path) if state_path is file else {} -%}
+{% set state_theme = state.theme | default(value={}) -%}
+{% set theme_source = state_theme.source | default(value=config.theme.source) -%}
+{% set palette_name = state_theme.custom_palette | default(value=config.theme.custom_palette) -%}
+{% set mode = state_theme.mode | default(value=config.theme.mode) -%}
+{% set mode = "light" if mode == "auto" else mode -%}
+{% set fallback_scheme = theme_source ~ " " ~ palette_name -%}
+{% set fallback_scheme_arg = fallback_scheme | quote -%}
+{% set fallback_mode_arg = mode | quote -%}
+{% set scheme = exec(command="noctalia msg color-scheme-get 2>/dev/null || printf '%s' " ~ fallback_scheme_arg) | split(pat=" ") -%}
+{% set mode = exec(command="noctalia msg theme-mode-get 2>/dev/null || printf '%s' " ~ fallback_mode_arg) -%}
+{% if scheme[0] != "custom" -%}
+  {{ throw(message="Noctalia theme templates require a custom palette") }}
+{% endif -%}
+{% set palette_name = scheme[1:] | join(sep=" ") -%}
+{% set palette = read_json(path=".config/noctalia/palettes/" ~ palette_name ~ ".json") -%}
+{% set colors = palette[mode] -%}
+# Theme: {{ palette_name }} ({{ mode }})
+
+[styles.cpu]
+all_entry_colour = "{{ colors.on_surface }}"
+avg_entry_colour = "{{ colors.primary }}"
+cpu_core_colours = [
+    "{{ colors.primary }}",
+    "{{ colors.terminal.bright.yellow }}",
+    "{{ colors.secondary }}",
+    "{{ colors.terminal.normal.green }}",
+    "{{ colors.terminal.normal.blue }}",
+    "{{ colors.tertiary }}",
+    "{{ colors.terminal.bright.red }}",
+    "{{ colors.terminal.bright.cyan }}",
+]
+
+[styles.temp_graph]
+temp_graph_colour_styles = [
+    "{{ colors.primary }}",
+    "{{ colors.terminal.bright.yellow }}",
+    "{{ colors.secondary }}",
+    "{{ colors.terminal.normal.green }}",
+    "{{ colors.terminal.normal.blue }}",
+    "{{ colors.tertiary }}",
+    "{{ colors.terminal.bright.red }}",
+    "{{ colors.terminal.bright.cyan }}",
+]
+
+[styles.memory]
+ram_colour = "{{ colors.terminal.bright.magenta }}"
+cache_colour = "{{ colors.terminal.bright.cyan }}"
+swap_colour = "{{ colors.terminal.bright.yellow }}"
+arc_colour = "{{ colors.terminal.normal.cyan }}"
+gpu_colours = [
+    "{{ colors.primary }}",
+    "{{ colors.terminal.bright.yellow }}",
+    "{{ colors.secondary }}",
+    "{{ colors.terminal.normal.green }}",
+    "{{ colors.terminal.normal.blue }}",
+    "{{ colors.tertiary }}",
+    "{{ colors.terminal.bright.red }}",
+    "{{ colors.terminal.bright.cyan }}",
+]
+
+[styles.network]
+rx_colour = "{{ colors.terminal.normal.green }}"
+tx_colour = "{{ colors.terminal.normal.blue }}"
+rx_total_colour = "{{ colors.terminal.normal.green }}"
+tx_total_colour = "{{ colors.terminal.normal.blue }}"
+
+[styles.battery]
+high_battery_colour = "{{ colors.terminal.normal.green }}"
+medium_battery_colour = "{{ colors.terminal.bright.yellow }}"
+low_battery_colour = "{{ colors.error }}"
+
+[styles.tables]
+headers = { bold = true, colour = "{{ colors.primary }}" }
+
+[styles.graphs]
+graph_colour = "{{ colors.on_surface_variant }}"
+legend_text = "{{ colors.on_surface }}"
+
+[styles.widgets]
+border_colour = "{{ colors.on_surface_variant }}"
+selected_border_colour = "{{ colors.primary }}"
+widget_title = "{{ colors.on_surface_variant }}"
+text = "{{ colors.on_surface }}"
+selected_text = { bg_colour = "{{ colors.primary }}", colour = "{{ colors.on_primary }}" }
+disabled_text = "{{ colors.on_surface_variant }}"
+bg_colour = "{{ colors.surface }}"
+thread_text = "{{ colors.terminal.bright.cyan }}"
