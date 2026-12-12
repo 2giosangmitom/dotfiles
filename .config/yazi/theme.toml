@@ -1,1 +1,3 @@
-themes/nightfall.toml
+[flavor]
+dark = "nightfall"
+light = "winter"
