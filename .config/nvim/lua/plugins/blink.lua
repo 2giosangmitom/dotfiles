@@ -6,6 +6,9 @@ return {
   ---@module "blink-cmp"
   ---@type blink.cmp.Config
   opts = {
+    snippets = {
+      preset = 'default',
+    },
     keymap = { preset = 'super-tab' },
     signature = {
       enabled = true,
@@ -14,8 +17,23 @@ return {
       },
     },
     completion = {
+      menu = {
+        draw = {
+          treesitter = { 'lsp' },
+        },
+      },
       documentation = {
         auto_show = true,
+      },
+    },
+    cmdline = {
+      enabled = true,
+      completion = {
+        list = {
+          selection = {
+            preselect = false,
+          },
+        },
       },
     },
     sources = {
