@@ -4,4 +4,8 @@ environment {
   XMODIFIERS "@im=fcitx"
   MOZ_ENABLE_WAYLAND "1"
   NVD_BACKEND "direct"
+  GDK_BACKEND "wayland,x11,*"
+  QT_QPA_PLATFORM "wayland;xcb"
+  XDG_CURRENT_DESKTOP "niri"
+  XDG_SESSION_DESKTOP "niri"
 }
