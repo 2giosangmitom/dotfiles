@@ -43,6 +43,7 @@ return {
           relativenumber = true,
           scrolloff = 8,
           sidescrolloff = 8,
+          winborder = 'rounded',
           laststatus = 3,
           conceallevel = 2,
           winblend = 0,

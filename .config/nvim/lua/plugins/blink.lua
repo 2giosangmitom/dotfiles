@@ -14,7 +14,9 @@ return {
       },
     },
     completion = {
-      documentation = { auto_show = true },
+      documentation = {
+        auto_show = true,
+      },
     },
     sources = {
       default = { 'lsp', 'path', 'snippets', 'buffer' },

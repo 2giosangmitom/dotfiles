@@ -12,15 +12,20 @@ return {
         file_operations = false,
         config = {
           ['*'] = {
-            capabilities = vim.tbl_deep_extend('force', vim.lsp.protocol.make_client_capabilities(), {
-              workspace = {
-                fileOperations = {
-                  dynamicRegistration = true,
-                  willRename = true,
-                  didRename = true,
+            capabilities = vim.tbl_deep_extend(
+              'force',
+              vim.lsp.protocol.make_client_capabilities(),
+              require('blink.cmp').get_lsp_capabilities(),
+              {
+                workspace = {
+                  fileOperations = {
+                    dynamicRegistration = true,
+                    willRename = true,
+                    didRename = true,
+                  },
                 },
-              },
-            }),
+              }
+            ),
           },
         },
         features = {
