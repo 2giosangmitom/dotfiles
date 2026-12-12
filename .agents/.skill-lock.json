@@ -274,14 +274,14 @@
       "updatedAt": "2026-12-11T11:00:35.985Z"
     },
     "ponytail-review": {
-      "commit": "14f133a35df6c6e629faaec19135c0aa79d05665",
+      "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
       "installedAt": "2026-12-11T11:01:24.421Z",
-      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "skillFolderHash": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
       "skillPath": "skills/ponytail-review/SKILL.md",
       "source": "DietrichGebert/ponytail",
       "sourceType": "github",
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-12-11T11:01:24.421Z"
+      "updatedAt": "2026-12-12T06:37:29.312Z"
     },
     "remove-animations": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
