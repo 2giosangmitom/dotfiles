@@ -35,7 +35,7 @@ graph_colour = "#c0c5c1"
 legend_text = "#f5f5dc"
 
 [styles.widgets]
-border_colour = "#c0c5c1"
+border_colour = "#414850"
 selected_border_colour = "#eddfe0"
 widget_title = "#c0c5c1"
 text = "#f5f5dc"

@@ -82,7 +82,7 @@ graph_colour = "{{ colors.on_surface_variant }}"
 legend_text = "{{ colors.on_surface }}"
 
 [styles.widgets]
-border_colour = "{{ colors.on_surface_variant }}"
+border_colour = "{{ colors.outline_variant }}"
 selected_border_colour = "{{ colors.primary }}"
 widget_title = "{{ colors.on_surface_variant }}"
 text = "{{ colors.on_surface }}"

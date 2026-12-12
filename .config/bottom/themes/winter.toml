@@ -3,44 +3,44 @@
 
 [styles.cpu]
 all_entry_colour = "#273548"
-avg_entry_colour = "#245EA8"
-cpu_core_colours = [ "#245EA8", "#8A5A00", "#087F9B", "#287A45", "#2B6CB0", "#9C466D", "#B9384B", "#187A70" ]
+avg_entry_colour = "#235AA1"
+cpu_core_colours = [ "#235AA1", "#7C5100", "#066277", "#22663A", "#255C96", "#8C3F62", "#A13141", "#14655D" ]
 
 [styles.temp_graph]
-temp_graph_colour_styles = [ "#245EA8", "#8A5A00", "#087F9B", "#287A45", "#2B6CB0", "#9C466D", "#B9384B", "#187A70" ]
+temp_graph_colour_styles = [ "#235AA1", "#7C5100", "#066277", "#22663A", "#255C96", "#8C3F62", "#A13141", "#14655D" ]
 
 [styles.memory]
 ram_colour = "#7D3C98"
-cache_colour = "#187A70"
-swap_colour = "#8A5A00"
-arc_colour = "#087F9B"
-gpu_colours = [ "#245EA8", "#8A5A00", "#087F9B", "#287A45", "#2B6CB0", "#9C466D", "#B9384B", "#187A70" ]
+cache_colour = "#14655D"
+swap_colour = "#7C5100"
+arc_colour = "#066277"
+gpu_colours = [ "#235AA1", "#7C5100", "#066277", "#22663A", "#255C96", "#8C3F62", "#A13141", "#14655D" ]
 
 [styles.network]
-rx_colour = "#287A45"
-tx_colour = "#2B6CB0"
-rx_total_colour = "#287A45"
-tx_total_colour = "#2B6CB0"
+rx_colour = "#22663A"
+tx_colour = "#255C96"
+rx_total_colour = "#22663A"
+tx_total_colour = "#255C96"
 
 [styles.battery]
-high_battery_colour = "#287A45"
-medium_battery_colour = "#8A5A00"
-low_battery_colour = "#B4233C"
+high_battery_colour = "#22663A"
+medium_battery_colour = "#7C5100"
+low_battery_colour = "#AB2139"
 
 [styles.tables]
-headers = { bold = true, colour = "#245EA8" }
+headers = { bold = true, colour = "#235AA1" }
 
 [styles.graphs]
 graph_colour = "#465568"
 legend_text = "#273548"
 
 [styles.widgets]
-border_colour = "#465568"
-selected_border_colour = "#245EA8"
+border_colour = "#D3DCE8"
+selected_border_colour = "#235AA1"
 widget_title = "#465568"
 text = "#273548"
-selected_text = { bg_colour = "#245EA8", colour = "#F7F9FC" }
+selected_text = { bg_colour = "#235AA1", colour = "#F7F9FC" }
 disabled_text = "#465568"
 bg_colour = "#F7F9FC"
-thread_text = "#187A70"
+thread_text = "#14655D"
 

@@ -1,0 +1,18 @@
+{% set config = read_toml(path=".config/noctalia/noctalia-config.toml") -%}
+{% set state_home = get_env(name="XDG_STATE_HOME", default=env.HOME ~ "/.local/state") -%}
+{% set state_home = state_home if state_home != "" else env.HOME ~ "/.local/state" -%}
+{% set state_path = state_home ~ "/noctalia/settings.toml" -%}
+{% set state = read_toml(path=state_path) if state_path is file else {} -%}
+{% set state_theme = state.theme | default(value={}) -%}
+{% set theme_source = state_theme.source | default(value=config.theme.source) -%}
+{% set palette_name = state_theme.custom_palette | default(value=config.theme.custom_palette) -%}
+{% set fallback_scheme = theme_source ~ " " ~ palette_name -%}
+{% set fallback_scheme_arg = fallback_scheme | quote -%}
+{% set scheme = exec(command="noctalia msg color-scheme-get 2>/dev/null || printf '%s' " ~ fallback_scheme_arg) | split(pat=" ") -%}
+{% if scheme[0] != "custom" -%}
+  {{ throw(message="Noctalia theme templates require a custom palette") }}
+{% endif -%}
+{% set palette_name = scheme[1:] | join(sep=" ") -%}
+[flavor]
+dark = "{{ palette_name }}"
+light = "{{ palette_name }}"

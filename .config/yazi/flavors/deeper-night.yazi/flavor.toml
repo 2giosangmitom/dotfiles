@@ -5,7 +5,7 @@
 cwd = { fg = "#b5ffe9" }
 find_keyword = { fg = "#fcc737", bold = true }
 find_position = { fg = "#e2adf2", bg = "reset", bold = true }
-symlink_target = { fg = "#7071b5", italic = true }
+symlink_target = { fg = "#8587c5", italic = true }
 marker_copied = { fg = "#a6e3a1", bg = "#a6e3a1" }
 marker_cut = { fg = "#ff5e5b", bg = "#ff5e5b" }
 marker_marked = { fg = "#72bda3", bg = "#72bda3" }
@@ -37,7 +37,7 @@ preview = { underline = true }
 overall = { fg = "#f8e9e9", bg = "#0e131b" }
 sep_left = { open = "", close = "" }
 sep_right = { open = "", close = "" }
-perm_sep = { fg = "#4c5480" }
+perm_sep = { fg = "#59628e" }
 perm_type = { fg = "#94e2d5" }
 perm_read = { fg = "#fcc737" }
 perm_write = { fg = "#ff5e5b" }
@@ -51,7 +51,7 @@ border = { fg = "#89b4fa" }
 cols = 3
 mask = { bg = "#262e40" }
 cand = { fg = "#b5ffe9" }
-rest = { fg = "#7071b5" }
+rest = { fg = "#8587c5" }
 desc = { fg = "#e2adf2" }
 separator = "  "
 separator_style = { fg = "#3a4360" }
@@ -108,7 +108,7 @@ rules = [
   { mime = "**/{audio,video}/*", fg = "#fcc737" },
   { mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#e2adf2" },
   { mime = "**/application/{pdf,doc,rtf}", fg = "#a6e3a1" },
-  { mime = "vfs/{absent,stale}", fg = "#7071b5" },
+  { mime = "vfs/{absent,stale}", fg = "#8587c5" },
   { url = "*", is = "orphan", bg = "#ff5e5b" },
   { url = "*", is = "dummy", bg = "#ff5e5b" },
   { url = "*/", is = "dummy", bg = "#ff5e5b" },

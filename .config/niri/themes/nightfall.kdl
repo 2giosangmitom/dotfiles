@@ -5,25 +5,25 @@ layout {
     background-color "#141423"
 
     focus-ring {
-        active-color "#9a86fd"
+        active-color "#a08dfd"
         inactive-color "#3b3b66"
-        urgent-color "#ff4860"
+        urgent-color "#ff536a"
     }
 
     border {
-        active-color "#9a86fd"
+        active-color "#a08dfd"
         inactive-color "#3b3b66"
-        urgent-color "#ff4860"
+        urgent-color "#ff536a"
     }
 
     tab-indicator {
-        active-color "#9a86fd"
+        active-color "#a08dfd"
         inactive-color "#3b3b66"
-        urgent-color "#ff4860"
+        urgent-color "#ff536a"
     }
 
     insert-hint {
-        color "#9a86fd80"
+        color "#a08dfd80"
     }
 }
 

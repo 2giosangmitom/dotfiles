@@ -3,7 +3,13 @@
 "~/.config/niri" = { source = ".config/niri", mode = "symlink-each", exclude = ["**/*.tera"] }
 "~/.config/kitty" = { source = ".config/kitty", mode = "symlink-each", exclude = ["**/*.tera"] }
 "~/.config/noctalia" = { source = ".config/noctalia", mode = "symlink" }
+"~/.config/fish" = { source = ".config/fish", mode = "symlink-each" }
+"~/.config/starship.toml" = { source = ".config/starship.toml", mode = "symlink" }
 "~/.config/bottom/themes" = { source = ".config/bottom/themes", mode = "symlink" }
+"~/.config/lazygit/themes" = { source = ".config/lazygit/themes", mode = "symlink" }
+"~/.config/yazi" = { source = ".config/yazi", mode = "symlink-each", exclude = ["**/*.tera"] }
+"~/.config/yazi/theme.toml" = { source = ".config/yazi/theme.toml.tera", mode = "template" }
+"~/.config/lazygit/config.yml" = { source = ".config/lazygit/config.yml.tera", mode = "template" }
 "~/.config/bottom/bottom.toml" = { source = ".config/bottom/bottom.toml.tera", mode = "template" }
 "~/.config/niri/themes/current.kdl" = { source = ".config/niri/themes/current.kdl.tera", mode = "template" }
 "~/.config/kitty/themes/current.conf" = { source = ".config/kitty/themes/current.conf.tera", mode = "template" }
@@ -15,7 +21,8 @@
 [tasks."theme:render"]
 description = "Render application themes from the active Noctalia palette"
 run = [
-  "mise dot apply --yes ~/.config/niri/themes/current.kdl ~/.config/kitty/themes/current.conf ~/.config/bottom/bottom.toml ~/.config/nvim/lua/config/theme.lua",
+  "mise dot apply --yes ~/.config/niri/themes/current.kdl ~/.config/kitty/themes/current.conf ~/.config/bottom/bottom.toml ~/.config/nvim/lua/config/theme.lua ~/.config/lazygit/config.yml ~/.config/yazi/theme.toml",
+  "ya emit-to 0 app:theme 2>/dev/null || true",
   "niri msg action load-config-file",
   "pkill -USR1 -x kitty || true",
 ]
