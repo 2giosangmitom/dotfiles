@@ -3,7 +3,7 @@ return {
   ---@module "astroui"
   ---@type AstroUIOpts
   opts = {
-    colorscheme = require('config.theme').colorscheme,
+    colorscheme = 'tokyonight',
     status = {
       modes = {
         n = { 'NORMAL', 'StatuslineModeNormal' },

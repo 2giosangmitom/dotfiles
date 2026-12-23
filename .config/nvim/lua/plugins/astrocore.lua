@@ -38,7 +38,7 @@ return {
         },
       },
       options = {
-        opt = {
+        o = {
           autoread = true,
           relativenumber = true,
           scrolloff = 8,

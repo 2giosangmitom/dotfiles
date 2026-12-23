@@ -26,6 +26,9 @@ require('lazy').setup({
   dev = {
     path = '~/Projects',
   },
+  ui = {
+    backdrop = 100,
+  },
 })
 
 require('vim._core.ui2').enable({

@@ -33,7 +33,7 @@ return {
           },
         },
       }
-      vim.list_extend(opts.servers, { 'yamlls' })
+      table.insert(opts.servers, 'yamlls')
       return opts
     end,
   },

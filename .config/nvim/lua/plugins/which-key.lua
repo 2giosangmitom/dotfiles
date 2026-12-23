@@ -4,6 +4,7 @@ return {
   ---@module "which-key"
   ---@type wk.Config
   opts = {
+    preset = 'helix',
     triggers = {
       { '<leader>', mode = { 'n', 'x' } },
       { '[', mode = 'n' },
