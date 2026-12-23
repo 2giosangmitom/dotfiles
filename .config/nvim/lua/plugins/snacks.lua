@@ -2,7 +2,7 @@ return {
   'folke/snacks.nvim',
   lazy = false,
   priority = 1000,
-  dependencies = { 'nvim-tree/nvim-web-devicons' },
+  dependencies = { 'nvim-mini/mini.icons' },
   ---@type snacks.Config
   opts = {
     bigfile = {
@@ -22,6 +22,15 @@ return {
         pick = function(cmd, opts)
           require('fzf-lua')[cmd](opts)
         end,
+        keys = {
+          { icon = ' ', key = 'f', desc = 'Find File', action = ":lua Snacks.dashboard.pick('files')" },
+          { icon = ' ', key = 'n', desc = 'New File', action = ':ene | startinsert' },
+          { icon = ' ', key = 't', desc = 'Find Text', action = ":lua Snacks.dashboard.pick('live_grep')" },
+          { icon = ' ', key = 'r', desc = 'Recent Files', action = ":lua Snacks.dashboard.pick('oldfiles')" },
+          { icon = ' ', key = 's', desc = 'Restore Session', section = 'session' },
+          { icon = '󰒲 ', key = 'l', desc = 'Lazy', action = ':Lazy', enabled = package.loaded.lazy },
+          { icon = ' ', key = 'q', desc = 'Quit', action = ':qa' },
+        },
       },
     },
     explorer = { enabled = true },
@@ -133,12 +142,8 @@ return {
   config = function(_, opts)
     require('snacks').setup(opts)
 
-    Snacks.toggle.indent():map('<leader>ui')
-    Snacks.toggle.scroll():map('<leader>us')
-    Snacks.toggle.words():map('<leader>uw')
-    Snacks.toggle.diagnostics():map('<leader>ud')
-    Snacks.toggle.inlay_hints():map('<leader>uh')
-    Snacks.toggle.option('relativenumber', { name = 'Relative number' }):map('<leader>ur')
-    Snacks.toggle.option('wrap', { name = 'Wrap' }):map('<leader>uW')
+    Snacks.util.icon = function(name, cat)
+      return require('mini.icons').get(cat, name)
+    end
   end,
 }

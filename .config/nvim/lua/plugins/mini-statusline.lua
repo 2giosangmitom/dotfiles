@@ -1,7 +1,7 @@
 return {
   'nvim-mini/mini.statusline',
   event = 'VeryLazy',
-  dependencies = { 'AstroNvim/astroui', 'nvim-tree/nvim-web-devicons' },
+  dependencies = { 'AstroNvim/astroui', 'nvim-mini/mini.icons' },
   opts = function()
     local mini = require('mini.statusline')
     local astroui_condition = require('astroui.status.condition')

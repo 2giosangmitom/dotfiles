@@ -1,6 +1,6 @@
 return {
   'ibhagwan/fzf-lua',
-  dependencies = { 'nvim-tree/nvim-web-devicons' },
+  dependencies = { 'nvim-mini/mini.icons' },
   event = 'VimEnter',
   ---@module "fzf-lua"
   ---@type fzf-lua.Config
@@ -8,7 +8,7 @@ return {
     { 'default-prompt' },
     fzf_colors = true,
     defaults = {
-      file_icons = true,
+      file_icons = 'mini',
       git_icons = true,
     },
     files = { cwd_prompt = false },
