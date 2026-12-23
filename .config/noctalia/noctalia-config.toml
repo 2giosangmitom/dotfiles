@@ -11,6 +11,7 @@ save_to_file = true
 directory = "~/Pictures/Screenshots"
 filename_pattern = "Screenshot from %Y-%m-%d %H-%M-%S"
 copy_to_clipboard = true
+confirm_region = true
 
 [shell.panel]
 transparency_mode = "glass"
