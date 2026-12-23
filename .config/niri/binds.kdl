@@ -5,6 +5,7 @@ binds {
   Mod+D repeat=false hotkey-overlay-title="Toggle Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
   Mod+B repeat=false hotkey-overlay-title="Open Brave" { spawn "brave"; }
   Mod+E repeat=false hotkey-overlay-title="Open Files" { spawn "nautilus" "--new-window"; }
+  Mod+Ctrl+Period repeat=false hotkey-overlay-title="Toggle handy" { spawn "mise" "exec" "--" "Handy.AppImage" "--toggle-transcription"; }
 
   Mod+Ctrl+V repeat=false hotkey-overlay-title="Clipboard History" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
   Mod+Ctrl+Space repeat=false hotkey-overlay-title="Control Center" { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
