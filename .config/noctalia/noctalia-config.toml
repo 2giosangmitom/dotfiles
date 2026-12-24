@@ -13,7 +13,14 @@ filename_pattern = "Screenshot from %Y-%m-%d %H-%M-%S"
 copy_to_clipboard = true
 confirm_region = true
 
+[shell.launcher]
+layout = "startmenu"
+show_session_button = false
+show_settings_button = false
+show_navigation_labels = true
+
 [shell.panel]
+open_near_click_launcher = true
 transparency_mode = "glass"
 
 [osd.kinds]
