@@ -27,7 +27,11 @@ return {
       end
       vim.list_extend(bundles, require('spring_boot').java_extensions())
 
-      opts.cmd = { vim.fn.exepath('jdtls'), '--jvm-arg=-javaagent:' .. lombok_jar }
+      opts.cmd = {
+        vim.fn.exepath('jdtls'),
+        '--jvm-arg=-javaagent:' .. lombok_jar,
+        '--jvm-arg=-Djava.debug.allowUnauthenticatedLoopback=true',
+      }
       opts.jdtls = {
         init_options = {
           bundles = bundles,
