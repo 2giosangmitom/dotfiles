@@ -1,5 +1,5 @@
 [dotfiles]
-"~/.config/nvim" = { source = ".config/nvim", mode = "symlink-each", exclude = ["**/*.tera"] }
+"~/.config/nvim" = { source = ".config/nvim", mode = "symlink" }
 "~/.config/niri" = { source = ".config/niri", mode = "symlink-each", exclude = ["**/*.tera"] }
 "~/.config/kitty" = { source = ".config/kitty", mode = "symlink-each", exclude = ["**/*.tera"] }
 "~/.config/noctalia" = { source = ".config/noctalia", mode = "symlink" }
@@ -13,7 +13,6 @@
 "~/.config/bottom/bottom.toml" = { source = ".config/bottom/bottom.toml.tera", mode = "template" }
 "~/.config/niri/themes/current.kdl" = { source = ".config/niri/themes/current.kdl.tera", mode = "template" }
 "~/.config/kitty/themes/current.conf" = { source = ".config/kitty/themes/current.conf.tera", mode = "template" }
-"~/.config/nvim/lua/config/theme.lua" = { source = ".config/nvim/lua/config/theme.lua.tera", mode = "template" }
 "~/.agents/.skill-lock.json" = {}
 "~/.agents/skills/2giosangmitom-commit" = {}
 "~/.agents/skills/2giosangmitom-create-pr" = {}
