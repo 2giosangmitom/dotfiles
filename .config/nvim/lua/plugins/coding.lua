@@ -5,6 +5,11 @@ return {
       keymap = {
         preset = 'super-tab',
       },
+      cmdline = {
+        completion = {
+          menu = { auto_show = false },
+        },
+      },
       completion = {
         menu = { border = 'rounded' },
         documentation = { window = { border = 'rounded' } },
