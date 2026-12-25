@@ -1,5 +1,12 @@
 return {
   {
+    'folke/tokyonight.nvim',
+    opts = {
+      style = 'night',
+    },
+  },
+
+  {
     'folke/noice.nvim',
     opts = {
       presets = {

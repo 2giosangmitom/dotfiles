@@ -1,7 +1,7 @@
 [theme]
 mode = "dark"
 source = "custom"
-custom_palette = "nightfall"
+custom_palette = "tokyonight-night"
 
 [shell]
 settings_window_translucent = true

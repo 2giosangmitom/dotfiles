@@ -1,0 +1,32 @@
+// tokyonight.nvim - the night flavor
+// Hand-ported (no upstream niri extra), based on tokyonight-night kitty colors.
+
+layout {
+    background-color "#1a1b26"
+
+    focus-ring {
+        active-color "#7aa2f7"
+        inactive-color "#292e42"
+        urgent-color "#f7768e"
+    }
+
+    border {
+        active-color "#7aa2f7"
+        inactive-color "#292e42"
+        urgent-color "#f7768e"
+    }
+
+    tab-indicator {
+        active-color "#7aa2f7"
+        inactive-color "#292e42"
+        urgent-color "#f7768e"
+    }
+
+    insert-hint {
+        color "#7aa2f780"
+    }
+}
+
+overview {
+    backdrop-color "#16161e"
+}

@@ -1,0 +1,45 @@
+# tokyonight.nvim - the night flavor
+# Hand-ported (no upstream bottom extra), based on tokyonight-night colors.
+
+[styles.cpu]
+all_entry_colour = "#c0caf5"
+avg_entry_colour = "#7aa2f7"
+cpu_core_colours = [ "#7aa2f7", "#faba4a", "#7dcfff", "#9ece6a", "#7aa2f7", "#bb9af7", "#ff899d", "#a4daff" ]
+
+[styles.temp_graph]
+temp_graph_colour_styles = [ "#7aa2f7", "#faba4a", "#7dcfff", "#9ece6a", "#7aa2f7", "#bb9af7", "#ff899d", "#a4daff" ]
+
+[styles.memory]
+ram_colour = "#c7a9ff"
+cache_colour = "#a4daff"
+swap_colour = "#faba4a"
+arc_colour = "#7dcfff"
+gpu_colours = [ "#7aa2f7", "#faba4a", "#7dcfff", "#9ece6a", "#7aa2f7", "#bb9af7", "#ff899d", "#a4daff" ]
+
+[styles.network]
+rx_colour = "#9ece6a"
+tx_colour = "#7aa2f7"
+rx_total_colour = "#9ece6a"
+tx_total_colour = "#7aa2f7"
+
+[styles.battery]
+high_battery_colour = "#9ece6a"
+medium_battery_colour = "#faba4a"
+low_battery_colour = "#f7768e"
+
+[styles.tables]
+headers = { bold = true, colour = "#7aa2f7" }
+
+[styles.graphs]
+graph_colour = "#a9b1d6"
+legend_text = "#c0caf5"
+
+[styles.widgets]
+border_colour = "#292e42"
+selected_border_colour = "#7aa2f7"
+widget_title = "#a9b1d6"
+text = "#c0caf5"
+selected_text = { bg_colour = "#7aa2f7", colour = "#16161e" }
+disabled_text = "#a9b1d6"
+bg_colour = "#1a1b26"
+thread_text = "#a4daff"
