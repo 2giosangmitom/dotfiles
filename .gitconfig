@@ -1,0 +1,21 @@
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+[user]
+	name = Vo Quang Chien
+	email = 2giosangmitom@proton.me
+[push]
+	autoSetupRemote = true
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+  side-by-side = true
+[merge]
+	conflictStyle = zdiff3
+[init]
+	defaultBranch = main
