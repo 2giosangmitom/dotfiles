@@ -82,21 +82,6 @@ local function extension_bundles(tool)
   return bundles
 end
 
-local function extend_unique(target, source)
-  local seen = {}
-
-  for _, value in ipairs(target) do
-    seen[value] = true
-  end
-
-  for _, value in ipairs(source) do
-    if not seen[value] then
-      table.insert(target, value)
-      seen[value] = true
-    end
-  end
-end
-
 local dap_initialized = false
 
 return {
@@ -111,8 +96,8 @@ return {
       opts.jdtls.init_options = opts.jdtls.init_options or {}
       opts.jdtls.init_options.bundles = opts.jdtls.init_options.bundles or {}
 
-      extend_unique(opts.jdtls.init_options.bundles, debug_bundles)
-      extend_unique(opts.jdtls.init_options.bundles, test_bundles)
+      vim.list_extend(opts.jdtls.init_options.bundles, debug_bundles)
+      vim.list_extend(opts.jdtls.init_options.bundles, test_bundles)
 
       -- Command
       local jdtls = vim.fn.exepath('jdtls')
@@ -256,7 +241,7 @@ return {
           local spring_boot = require('spring_boot')
           local bundles = spring_boot.java_extensions(vim.fs.joinpath(path, 'jars'))
 
-          extend_unique(opts.jdtls.init_options.bundles, bundles)
+          vim.list_extend(opts.jdtls.init_options.bundles, bundles)
         end,
       },
     },
