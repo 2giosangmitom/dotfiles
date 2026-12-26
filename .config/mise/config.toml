@@ -1,0 +1,68 @@
+[settings]
+pipx.uvx = true
+minimum_release_age_excludes = ["neovim", "bun"]
+
+[tools]
+node = "22"
+java = "temurin-25"
+pnpm = "latest"
+uv = "latest"
+agent-browser = "latest"
+gradle = "latest"
+neovim = "latest"
+stylua = "latest"
+lua-language-server = "latest"
+"vfox:tinnet/vfox-jdtls" = "latest"
+oxfmt = "latest"
+oxlint = "latest"
+"npm:yaml-language-server" = "latest"
+"npm:@t1ckbase/vscode-langservers-extracted" = "latest"
+tombi = "latest"
+"npm:@vue/language-server" = "latest"
+"npm:@vtsls/language-server" = "latest"
+ty = "latest"
+ruff = "latest"
+"npm:@tailwindcss/language-server" = "latest"
+google-java-format = "latest"
+shfmt = "latest"
+"npm:skills" = "latest"
+maven = "latest"
+"github:redhat-developer/vscode-xml" = { version = "latest" }
+"npm:context-mode" = "latest"
+bun = "latest"
+kiro-cli = "latest"
+rust-analyzer = "latest"
+rust = "latest"
+cargo-binstall = "latest"
+"github:cjpais/Handy" = "latest"
+"aqua:floci-io/floci-cli" = "latest"
+"github:github/copilot-language-server-release" = "latest"
+
+[tools."http:vscode-java-test"]
+version = "latest"
+url = "https://open-vsx.org/api/vscjava/vscode-java-test/{{ version }}/file/vscjava.vscode-java-test-{{ version }}.vsix"
+version_list_url = "https://open-vsx.org/api/vscjava/vscode-java-test/latest"
+version_expr = 'sortVersions(filter(keys(fromJSON(body).allVersions), # != "latest" && # != "pre-release"))'
+format = "zip"
+strip_components = 0
+
+[tools."http:vscode-java-debug"]
+version = "latest"
+url = "https://open-vsx.org/api/vscjava/vscode-java-debug/{{ version }}/file/vscjava.vscode-java-debug-{{ version }}.vsix"
+version_list_url = "https://open-vsx.org/api/vscjava/vscode-java-debug/latest"
+version_expr = 'sortVersions(filter(keys(fromJSON(body).allVersions), # != "latest" && # != "pre-release"))'
+format = "zip"
+strip_components = 0
+
+[tools."http:vscode-spring-boot"]
+version = "latest"
+url = "https://open-vsx.org/api/VMware/vscode-spring-boot/{{ version }}/file/VMware.vscode-spring-boot-{{ version }}.vsix"
+version_list_url = "https://open-vsx.org/api/VMware/vscode-spring-boot/latest"
+version_expr = '[fromJSON(body).version]'
+format = "zip"
+strip_components = 0
+
+[tools."github:microsoft/vscode-js-debug"]
+version = "latest"
+asset_pattern = "js-debug-dap-*.tar.gz"
+strip_components = 1
