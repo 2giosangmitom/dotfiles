@@ -34,6 +34,9 @@ wifi = false
 [bar.default]
 widget_spacing = 14
 font_family = "Roboto"
+capsule = true
+capsule_foreground = "on_surface"
+capsule_fill = "surface_container"
 start = ["workspaces", "privacy", "active_window"]
 center = ["clock", "notifications"]
 end = ["tray", "network", "volume", "battery", "cpu", "ram", "control-center"]
