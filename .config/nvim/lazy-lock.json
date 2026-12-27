@@ -41,6 +41,7 @@
   "overseer.nvim": { "branch": "master", "commit": "7ce566643eab52317c8444ccb99e812da0f85b20" },
   "persistence.nvim": { "branch": "main", "commit": "b20b2a7887bd39c1a356980b45e03250f3dce49c" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
+  "render-markdown.nvim": { "branch": "main", "commit": "980585a14875971b375d7736e1ac35152834fce0" },
   "rustaceanvim": { "branch": "main", "commit": "ce7e59ad0f7b549cf92560a732e84c7ce7207bfb" },
   "sidekick.nvim": { "branch": "main", "commit": "1766d2d4e34613cfa32c805f4e3a0566e99de387" },
   "snacks.nvim": { "branch": "main", "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04" },
