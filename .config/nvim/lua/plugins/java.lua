@@ -121,6 +121,13 @@ return {
 
       table.insert(opts.cmd, '--jvm-arg=-Djava.debug.allowUnauthenticatedLoopback=true')
 
+      local previous_root_dir = opts.root_dir
+      opts.root_dir = function(path)
+        return (previous_root_dir and previous_root_dir(path))
+          or (path ~= nil and path ~= '' and vim.fs.dirname(path))
+          or nil
+      end
+
       -- Handlers
       opts.jdtls.handlers = vim.tbl_extend('force', opts.jdtls.handlers or {}, {
         ['language/status'] = function() end,
@@ -224,7 +231,25 @@ return {
 
   {
     'JavaHello/spring-boot.nvim',
-    ft = { 'java', 'yaml', 'jproperties' },
+    ft = { 'java' },
+    init = function()
+      vim.api.nvim_create_autocmd('FileType', {
+        pattern = { 'yaml', 'jproperties' },
+        callback = function(args)
+          local name = vim.fs.basename(vim.api.nvim_buf_get_name(args.buf))
+          local is_app_config = (
+            args.match == 'yaml' and (name:match('^application.*%.ya?ml$') or name:match('^bootstrap.*%.ya?ml$'))
+          )
+            or (
+              args.match == 'jproperties'
+              and (name:match('^application.*%.properties$') or name:match('^bootstrap.*%.properties$'))
+            )
+          if is_app_config then
+            require('lazy').load({ plugins = { 'spring-boot.nvim' } })
+          end
+        end,
+      })
+    end,
     specs = {
       {
         'mfussenegger/nvim-jdtls',
@@ -261,6 +286,10 @@ return {
       end
 
       local jars = spring_boot.get_jars(vim.fs.joinpath(path, 'jars'))
+
+      if not vim.lsp.handlers['workspace/executeClientCommand'] then
+        vim.lsp.handlers['workspace/executeClientCommand'] = spring_boot.execute_client_command
+      end
 
       spring_boot.setup({
         ls_path = language_server,
