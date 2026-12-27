@@ -18,8 +18,9 @@
 	diffFilter = delta --color-only
 
 [delta]
-	navigate = true
+  navigate = true
   side-by-side = true
+  syntax-theme = Catppuccin Mocha
 
 [merge]
 	conflictStyle = zdiff3
