@@ -2,9 +2,6 @@ return {
   {
     'saghen/blink.cmp',
     opts = {
-      keymap = {
-        preset = 'super-tab',
-      },
       cmdline = {
         completion = {
           menu = { auto_show = false },
@@ -15,6 +12,23 @@ return {
         documentation = { window = { border = 'rounded' } },
       },
       signature = { window = { border = 'rounded' } },
+    },
+  },
+
+  {
+    '2giosangmitom/sqmeow.nvim',
+    cmd = 'Sqmeow',
+    dev = true,
+    opts = {},
+  },
+
+  {
+    'neovim/nvim-lspconfig',
+    opts = {
+      servers = {
+        mise = {},
+        gdscript = {},
+      },
     },
   },
 }

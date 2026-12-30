@@ -23,6 +23,9 @@ require('lazy').setup({
     lazy = false,
     version = false,
   },
+  dev = {
+    path = '~/Projects',
+  },
   install = { colorscheme = { 'tokyonight', 'habamax' } },
   checker = {
     enabled = true,
