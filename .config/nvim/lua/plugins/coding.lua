@@ -18,6 +18,7 @@ return {
   {
     '2giosangmitom/sqmeow.nvim',
     cmd = 'Sqmeow',
+    lazy = true,
     dev = true,
     opts = {},
   },
@@ -25,6 +26,7 @@ return {
   {
     'neovim/nvim-lspconfig',
     opts = {
+      inlay_hints = { enabled = false },
       servers = {
         mise = {},
         gdscript = {},

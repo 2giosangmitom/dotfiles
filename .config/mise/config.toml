@@ -3,7 +3,7 @@ pipx.uvx = true
 minimum_release_age_excludes = ["neovim", "bun"]
 
 [tools]
-node = "22"
+node = "26"
 java = "temurin-25"
 pnpm = "latest"
 uv = "latest"
@@ -39,6 +39,8 @@ cargo-binstall = "latest"
 marksman = "latest"
 markdownlint-cli2 = "latest"
 pi = "latest"
+opencode = "latest"
+agy = "latest"
 
 [tools."http:vscode-java-test"]
 version = "latest"

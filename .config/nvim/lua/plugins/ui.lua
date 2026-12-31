@@ -15,4 +15,14 @@ return {
       },
     },
   },
+
+  {
+    '2giosangmitom/nightfall.nvim',
+    dev = true,
+    lazy = true,
+    init = function()
+      vim.g.nightfall_dev = true
+    end,
+    opts = {},
+  },
 }
