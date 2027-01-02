@@ -33,4 +33,22 @@ return {
       },
     },
   },
+
+  {
+    'emrearmagan/atlas.nvim',
+    dependencies = {
+      'nvim-mini/mini.icons',
+      'esmuellert/codediff.nvim',
+      'folke/snacks.nvim',
+    },
+    ---@module "atlas"
+    ---@type AtlasConfig
+    opts = {
+      providers = {
+        github = {
+          auth_method = 'cli',
+        },
+      },
+    },
+  },
 }
